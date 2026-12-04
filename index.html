@@ -1264,6 +1264,24 @@ section:not(.opening):not(.cm) h2{font-size:clamp(1.9rem,3.2vw,2.6rem);line-heig
 /* paneles pareja/empleo mas compactos */
 .duo-grid.two-p .ph-panel{min-height:520px}
 @media (max-width:760px){.duo-grid.two-p .ph-panel{min-height:0;padding-top:220px}}
+/* testimonios dinamicos */
+.trot{display:grid;grid-template-columns:1fr!important;max-width:820px;margin:30px auto 0;gap:0!important}
+.trot>.q{width:100%;margin:0}
+.trot>.q{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .6s,transform .6s,visibility .6s;text-align:center}
+.trot>.q.on{opacity:1;visibility:visible;transform:none}
+.trot>.q p{font-size:clamp(1.15rem,2vw,1.4rem);text-align:center!important}
+.tdots{display:flex;justify-content:center;gap:8px;margin-top:22px}
+.tdots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer}
+.tdots button.on{background:var(--wine);width:26px;border-radius:999px}
+#testimonios{padding-block:60px}
+/* aliados de la comunidad */
+.allies-grid-wrap{margin:26px 0 24px}
+.allies-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:10px}
+.ally{background:rgba(253,251,248,.96);color:var(--ink);border-radius:18px;padding:18px 20px}
+.ally h4{font-family:"Cormorant Garamond",serif;font-size:1.4rem;color:var(--wine);margin:0 0 2px}
+.ally-who{font:600 .72rem var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--wine2)!important;margin:0 0 6px!important}
+.ally p{color:var(--muted)!important;margin:0;font-size:.95rem;text-align:left!important}
+@media (max-width:760px){.allies-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1341,7 +1359,7 @@ section:not(.opening):not(.cm) h2{font-size:clamp(1.9rem,3.2vw,2.6rem);line-heig
   <div class="wrap j2">
     <div class="j2-tx"><p class="eyebrow"><span class="es">Comunidad</span><span class="en">Community</span></p><h3><span class="es">Únete a Mujeres con Propósito</span><span class="en">Join Mujeres con Propósito</span></h3><p><span class="es">Eventos, guías y oportunidades para crecer juntas, directo a tu WhatsApp y a tu correo.</span><span class="en">Events, guides and opportunities to grow together, straight to your WhatsApp and inbox.</span></p></div>
     <div class="j2-act">
-      <div class="j2-btns"><a class="btn btn-gold" href="https://wa.me/12016799969?text=Hola%20M%C3%B3nica%2C%20quiero%20unirme%20al%20grupo%20de%20WhatsApp%20Mujeres%20con%20Prop%C3%B3sito" target="_blank" rel="noopener" data-join-wa><span class="es">Unirme al grupo de WhatsApp</span><span class="en">Join the WhatsApp group</span></a><a class="btn btn-line" href="mailto:info@mindfulbymonica.com?subject=Quiero%20recibir%20novedades%20de%20Mindful%20Wellness&body=Hola%20M%C3%B3nica%2C%20quiero%20recibir%20las%20novedades%2C%20eventos%20y%20gu%C3%ADas%20de%20Mindful%20Wellness.%20Mi%20nombre%20es%3A%20"><span class="es">Recibir novedades por correo</span><span class="en">Get updates by email</span></a></div>
+      <div class="j2-btns"><a class="btn btn-gold" href="https://chat.whatsapp.com/D322LqAVZrp3p107VCuqGq" target="_blank" rel="noopener" data-join-wa><span class="es">Unirme al grupo de WhatsApp</span><span class="en">Join the WhatsApp group</span></a><a class="btn btn-line" href="mailto:info@mindfulbymonica.com?subject=Quiero%20recibir%20novedades%20de%20Mindful%20Wellness&body=Hola%20M%C3%B3nica%2C%20quiero%20recibir%20las%20novedades%2C%20eventos%20y%20gu%C3%ADas%20de%20Mindful%20Wellness.%20Mi%20nombre%20es%3A%20"><span class="es">Recibir novedades por correo</span><span class="en">Get updates by email</span></a></div>
       <div class="j2-soc"><span><span class="es">Síguenos</span><span class="en">Follow us</span></span><a class="soc-youtube" href="https://www.youtube.com/@mindfulwellnessnyc" target="_blank" rel="noopener" aria-label="YouTube"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><b>YouTube</b></a><a class="soc-instagram" href="https://www.instagram.com/mindfulwellnessnyc" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><b>Instagram</b></a><a class="soc-facebook" href="https://www.facebook.com/mindfulwellnessnyc" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg><b>Facebook</b></a><a class="soc-linkedin" href="https://www.linkedin.com/in/monica-villalba-navarrete-6a691b116" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><b>LinkedIn</b></a></div>
     </div>
   </div>
@@ -1558,13 +1576,14 @@ section:not(.opening):not(.cm) h2{font-size:clamp(1.9rem,3.2vw,2.6rem);line-heig
       <p class="eyebrow"><span class="es">Testimonios</span><span class="en">Testimonials</span></p>
       <h2><span class="es">La confianza de quienes han trabajado con Mónica</span><span class="en">Trusted by those who have worked with Mónica</span></h2>
     </div>
-    <div class="quotes">
-      <div class="q"><p><span class="es">Una fuerza inspiradora: comprometida, creativa y rigurosa en sus métodos. Recibe a cada persona donde está y la ayuda a avanzar.</span><span class="en">An inspiring force: highly committed, creative and thorough in her methods. She meets people where they are and helps them move forward.</span></p><b>Julie Quinton</b><small><span class="es">Directora de Educación de Adultos, Make the Road NY</span><span class="en">Director in Adult Education, Make the Road NY</span></small></div>
+    <div class="quotes trot" id="trot" aria-live="polite">
+      <div class="q on"><p><span class="es">Una fuerza inspiradora: comprometida, creativa y rigurosa en sus métodos. Recibe a cada persona donde está y la ayuda a avanzar.</span><span class="en">An inspiring force: highly committed, creative and thorough in her methods. She meets people where they are and helps them move forward.</span></p><b>Julie Quinton</b><small><span class="es">Directora de Educación de Adultos, Make the Road NY</span><span class="en">Director in Adult Education, Make the Road NY</span></small></div>
       <div class="q"><p><span class="es">Te hace sentir bienvenida y escuchada, sin juicio. Si estás lista para dar el siguiente paso hacia tus metas, Mónica es tu persona.</span><span class="en">She makes you feel welcome and listened to without judgement. If you are ready to take the next step towards your goals, Monica is your person.</span></p><b>Lynda Lawrence</b><small><span class="es">Cofundadora, Yoga Share</span><span class="en">Co-Founder, Yoga Share</span></small></div>
       <div class="q"><p><span class="es">Me diste grandes ideas e información. Me siento más segura trabajando cada día en mi plan de acción y logrando mis metas.</span><span class="en">You gave me great ideas and information. I feel more confident working daily on my action plan and achieving my goals.</span></p><b>Benny</b><small>North Carolina</small></div>
       <div class="q"><p><span class="es">Me animaste a empezar las cosas de otra manera. Fue muy bueno, lo logré. Fue muy fácil hablar contigo; no me sentí juzgada. Creaste un lugar seguro para compartir mis pensamientos y preocupaciones.</span><span class="en">You encouraged me to start things in different ways. It was so good. I made it through. You were very easy to talk with. I did not feel judged. You created a safe place for me to share my thoughts and concerns.</span></p><b>Patricia</b><small>Louisiana</small></div>
       <div class="q"><p><span class="es">Doy gracias a Dios cada día por ponerte en mi camino. Sé que seguirás ayudando a mujeres como yo a superar los obstáculos que parecen no tener salida. Dios te bendiga, Mónica.</span><span class="en">I thank God every day for putting you on my path. I know that you will continue helping women like me to overcome the obstacles that seem to have no way out. God bless you, Monica.</span></p><b>Jenny</b><small>New York</small></div>
     </div>
+    <div class="tdots" id="tdots" aria-label="Testimonios"></div>
   </div>
 </section>
 
@@ -1729,6 +1748,7 @@ section:not(.opening):not(.cm) h2{font-size:clamp(1.9rem,3.2vw,2.6rem);line-heig
     <p class="eyebrow"><span class="es">Red de aliados</span><span class="en">Allies network</span></p>
     <h2><span class="es">Crezcamos juntos como aliados</span><span class="en">Let's grow together as allies</span></h2>
     <p><span class="es">Si tu negocio u organización comparte nuestros valores, únete a nuestra red de aliados y patrocinadores: visibilidad en nuestros eventos y conexión directa con nuestra comunidad.</span><span class="en">If your business or organization shares our values, join our allies and sponsors network: visibility at our events and a direct connection with our community.</span></p>
+    <div class="allies-grid-wrap"><p class="eyebrow"><span class="es">Emprendedoras de nuestra comunidad</span><span class="en">Entrepreneurs in our community</span></p><div class="allies-grid"><article class="ally"><h4>Sweet by Vale</h4><p class="ally-who">Valeria Reyes</p><p><span class="es">Postres artesanales hechos con amor y creatividad.</span><span class="en">Artisan desserts made with love and creativity.</span></p></article><article class="ally"><h4>Caminos del Cielo</h4><p class="ally-who">Marcela Gómez</p><p><span class="es">Aliada de Florecer en Gratitud.</span><span class="en">Partner of Florecer en Gratitud.</span></p></article><article class="ally"><h4>Café Bonaire</h4><p><span class="es">Aliado de Florecer en Gratitud.</span><span class="en">Partner of Florecer en Gratitud.</span></p></article></div></div>
     <div class="ctas">
       <a class="btn btn-gold" href="https://www.mindfulbymonica.com/jardin-mentespoderosas/florecer/sponsors.html"><span class="es">Quiero ser aliado</span><span class="en">Become an ally</span></a>
       <a class="btn btn-ghost" href="https://wa.me/12016799969?text=Hola%20M%C3%B3nica%2C%20quiero%20invitarte%20como%20conferencista" data-form="invitar" target="_blank" rel="noopener"><span class="es">Invita a Mónica a tu evento</span><span class="en">Invite Mónica to speak</span></a>
@@ -2065,5 +2085,14 @@ section:not(.opening):not(.cm) h2{font-size:clamp(1.9rem,3.2vw,2.6rem);line-heig
 })();
 </script>
 <script src="/forms.js?v=2"></script>
+<script>
+(function(){var r=document.getElementById('trot'),d=document.getElementById('tdots');if(!r||!d)return;var it=[].slice.call(r.children),i=0,t;
+if(it.length<2){d.hidden=true;return}
+it.forEach(function(q,n){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Testimonio '+(n+1));b.addEventListener('click',function(){go(n);start()});d.appendChild(b)});
+function go(n){it[i].classList.remove('on');d.children[i].classList.remove('on');i=n;it[i].classList.add('on');d.children[i].classList.add('on');var v=it[i].querySelector('video');if(v){v.currentTime=0;v.play&&v.play().catch(function(){})}}
+function start(){clearInterval(t);t=setInterval(function(){var v=it[i].querySelector('video');if(v&&!v.paused&&!v.ended)return;go((i+1)%it.length)},7000)}
+r.addEventListener('mouseenter',function(){clearInterval(t)});r.addEventListener('mouseleave',start);
+go(0);start()})();
+</script>
 </body>
 </html>
