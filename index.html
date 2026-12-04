@@ -1166,7 +1166,7 @@ footer a:hover{color:var(--gold2)}
 .ph-panel.ph-faces:before{background:linear-gradient(to top,rgba(46,13,33,.9) 0%,rgba(60,18,42,.7) 34%,rgba(78,26,56,.18) 52%,rgba(78,26,56,0) 64%)}
 
 /* Evolución oculto hasta su lanzamiento */
-[data-id="evolucion"],[data-add-id="evolucion"],a[href*="/evolucion/"]{display:none!important}
+/* Evolución ya lanzada: visible */
 </style>
 <style>.pc-inv{margin-top:14px;border-top:1px solid rgba(255,255,255,.25);padding-top:10px}.pc-inv summary{cursor:pointer;color:var(--gold2);font-weight:700;list-style:none}.pc-inv summary::-webkit-details-marker{display:none}.pc-inv summary:after{content:" +"}.pc-inv[open] summary:after{content:" −"}.pc-inv p{margin:8px 0 12px;color:var(--ivory);font-size:.95rem}.pc-inv p b{color:var(--gold2);font-size:1.15rem}.cmp-inv summary{cursor:pointer;color:var(--wine);font-weight:700;text-decoration:underline}.pc-price{margin:-4px 0 14px;color:var(--ivory);font-size:.95rem;opacity:.92}.pc-price b{color:var(--gold2);font-size:1.15rem;margin-right:2px}.ses-free{margin-top:14px}.ses-free a{color:var(--wine);font-weight:700;text-decoration:underline;text-underline-offset:4px}/* photo-visible panels */.two-p .ph-panel{min-height:880px}@media (max-width:900px){.two-p .ph-panel{min-height:0;padding-top:min(78vw,320px)}}.ph-faces .ph-in{text-shadow:0 1px 14px rgba(20,5,14,.5)}
 .cbranch.cb-faces{min-height:470px;background-position:center 62%!important}
@@ -1611,7 +1611,7 @@ p{text-align:left}
 .ind-hero--me .ih-in{padding:clamp(34px,5vw,64px);align-self:center;max-width:560px}
 .ind-hero--me .ih-in .lead{text-align:left}
 .ih-ph{margin:0;position:relative;min-height:420px}
-.ih-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block}
+.ih-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
 .ih-ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(91,42,92,.35),transparent 30%);pointer-events:none}
 nav.ih-paths{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0 0!important;padding:0!important;position:static!important;background:none!important}
 nav.ih-paths .ih-k{grid-column:1/-1;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#b256a7;font-weight:700;margin:4px 0 2px;display:flex;align-items:center;gap:12px}
@@ -1702,6 +1702,50 @@ p,li,blockquote{text-wrap:pretty}
 .pc-ask{margin:14px 0 0!important;font-size:.86rem;color:rgba(255,255,255,.78)!important}
 .pc-ask a{color:#f3e3b8;text-decoration:underline;text-underline-offset:3px;font-weight:600;display:inline-block}
 .pcs .pc-body{display:flex;flex-direction:column}
+
+/* Espacios más compactos entre secciones */
+section:not(.opening):not(.store){padding-top:56px!important;padding-bottom:56px!important}
+.duo{padding-block:40px!important}
+.ses{margin-top:56px!important}
+section.method{padding-top:48px!important;padding-bottom:36px!important}
+.st2-cta{margin-top:22px!important}
+.steps2{margin-top:24px!important}
+@media (max-width:640px){section:not(.opening):not(.store){padding-top:40px!important;padding-bottom:40px!important}.duo{padding-block:28px!important}.ses{margin-top:40px!important}}
+
+/* Trayectoria: tarjetas más compactas */
+.fxs{min-height:170px!important;margin-top:24px!important}
+.fx{padding:20px 22px!important}
+
+/* Sesiones uno a uno: simétricas y compactas */
+.flips{margin-top:22px!important;gap:16px!important}
+.flip{height:260px!important}
+.f-front{padding:22px!important}
+.fn2{font-size:2rem!important;line-height:1}
+.f-front h3{margin-top:14px!important;font-size:1.45rem!important;line-height:1.15;min-height:2.3em}
+.f-front p{font-size:.9rem!important}
+.f-more{margin-top:auto!important;padding-top:10px}
+.f-back{padding:20px!important}
+@media (max-width:560px){.flip{height:220px!important}.f-front h3{min-height:0}}
+
+/* Pie de página más liviano */
+footer{padding:44px 0 20px!important;font-size:.88rem!important}
+.f-menu{gap:20px!important;padding-bottom:24px!important;margin-bottom:24px!important}
+.f-menu h4{margin-bottom:10px!important;font-size:.7rem!important}
+.f-menu ul{gap:6px!important}
+.f-grid{gap:24px!important;align-items:start}
+.f-logo{margin-bottom:10px!important}.f-logo img{height:48px!important}
+footer h4{margin-bottom:10px!important}
+footer ul{gap:6px!important}
+footer li,footer p{line-height:1.55}
+.f-soc{gap:8px!important}
+.f-soc a{width:36px!important;height:36px!important;background:transparent!important;border:1px solid rgba(239,228,214,.35)!important;box-shadow:none!important}
+.f-soc a .ico{width:16px!important;height:16px!important}
+.f-soc a:hover{transform:translateY(-2px)!important;border-color:transparent!important}
+.f-soc a.soc-youtube:hover,.f-soc a[aria-label=YouTube]:hover{background:#FF0000!important}
+.f-soc a[aria-label=Instagram]:hover{background:linear-gradient(45deg,#F58529,#DD2A7B 55%,#8134AF)!important}
+.f-soc a[aria-label=Facebook]:hover{background:#0866FF!important}
+.f-soc a[aria-label=WhatsApp]:hover{background:#25D366!important}
+.f-soc a[aria-label=LinkedIn]:hover{background:#0A66C2!important}
 </style>
 </head>
 <body>
@@ -1932,7 +1976,7 @@ p,li,blockquote{text-wrap:pretty}
         <figure class="cm-ph"><img src="img/monica-blanco.jpg" alt="Mónica Villalba con vestido blanco en el jardín" loading="lazy" style="object-position:center 30%"></figure>
         <div class="cm-tx"><h3><span class="es">Mi vocación: acompañar y abrir posibilidades</span><span class="en">My calling: walking alongside people and opening possibilities</span></h3><p><span class="es">Durante más de veinte años he trabajado en ámbitos de apoyo social, salud y educación, acompañando a personas y comunidades de distintos orígenes. Mi trayectoria me ha permitido conectar el bienestar emocional con el aprendizaje, el cambio de hábitos y el desarrollo personal y laboral.</span><span class="en">For more than twenty years I have worked in social support, health and education, walking alongside people and communities from many backgrounds. My path has allowed me to connect emotional well-being with learning, habit change, and personal and professional growth.</span></p><p><span class="es">Nací en Colombia y he desarrollado mi camino profesional entre culturas, idiomas y comunidades. Como mujer inmigrante, conozco el esfuerzo que implica adaptarse, volver a empezar y construir nuevas oportunidades.</span><span class="en">I was born in Colombia and have built my career across cultures, languages and communities. As an immigrant woman, I know the effort it takes to adapt, start over and create new opportunities.</span></p><p><span class="es">Me interesa conocer a quienes acompaño: qué les importa, qué desean cambiar y qué recursos ya tienen para hacerlo. Creo que cada persona es experta en su propia vida y que los cambios necesitan tener sentido dentro de su realidad.</span><span class="en">I care about getting to know the people I work with: what matters to them, what they want to change and what resources they already have to do it. I believe each person is the expert on their own life, and that change has to make sense within their reality.</span></p></div>
       </article><details class="mh-more"><summary><span class="es">Lee mi historia completa</span><span class="en">Read my full story</span></summary><article class="cm-ch rv rev" id="mh-formacion">
-        <figure class="cm-ph"><img src="img/monica-azul-jardin.jpg" alt="Mónica Villalba con vestido azul en El Jardín" loading="lazy"></figure>
+        <figure class="cm-ph"><img src="img/foto-2db97aaf.jpg" alt="Mónica Villalba facilitando un taller" loading="lazy"></figure>
         <div class="cm-tx"><h3><span class="es">Formación que conecta con la vida</span><span class="en">Education that connects with real life</span></h3><p><span class="es">Soy profesional en Psicología, formada en Colombia, con especialización en Gerencia de Recursos Humanos y certificación en coaching de salud y bienestar por Wellcoaches en Estados Unidos.</span><span class="en">I am a Psychology professional trained in Colombia, with a specialization in Human Resources Management and a health and wellness coaching certification from Wellcoaches in the United States.</span></p><p><span class="es">Integro herramientas de entrevista motivacional, atención plena y enfoques centrados en la persona para facilitar el autoconocimiento y el cambio de hábitos.</span><span class="en">I integrate motivational interviewing, mindfulness and person-centered approaches to support self-awareness and habit change.</span></p><p><span class="es">He brindado coaching presencial, por teléfono y por videollamada a personas en Estados Unidos y Colombia, incluyendo participantes de habla hispana en atención primaria. Acompaño a cada persona a identificar sus motivaciones, establecer metas realistas y avanzar a su propio ritmo, respetando su cultura y sus valores.</span><span class="en">I have provided coaching in person, by phone and by video to people in the United States and Colombia, including Spanish-speaking participants in primary care. I help each person identify their motivations, set realistic goals and move forward at their own pace, respecting their culture and values.</span></p><p class="cm-note"><span class="es">El coaching no es psicoterapia ni sustituye la atención clínica.</span><span class="en">Coaching is not psychotherapy and does not replace clinical care.</span></p><details class="more">
         <summary><span class="es">Ver formación, credenciales y entrenamientos</span><span class="en">See education, credentials and trainings</span></summary>
         <div class="more-body cred-lists">
@@ -2022,7 +2066,7 @@ p,li,blockquote{text-wrap:pretty}
         <h2><span class="es">Tu crecimiento, a tu ritmo</span><span class="en">Your growth, at your pace</span></h2>
         <p class="lead"><span class="es">Acompañamiento uno a uno, virtual o presencial, para avanzar en tu vida, tus proyectos y tu carrera.</span><span class="en">One-on-one support, virtual or in person, to move forward in your life, your projects and your career.</span></p>
       </div>
-      <figure class="ih-ph"><img src="img/foto-8f7881af.jpg" alt="Mónica Villalba" loading="lazy"></figure>
+      <figure class="ih-ph"><img src="img/monica-azul-jardin.jpg" alt="Mónica Villalba con vestido azul en El Jardín" loading="lazy"></figure>
     </div>
     <nav class="ih-paths" aria-label="Elige tu camino"><span class="ih-k"><span class="es">Elige tu camino</span><span class="en">Choose your path</span></span><a href="#impulso"><b>01</b><span class="es">Impulso</span><span class="en">Impulso</span></a><a href="#evolucion"><b>02</b><span class="es">Evolución</span><span class="en">Evolución</span></a><a href="#emprendedores"><b>03</b><span class="es">Crezcamos juntas</span><span class="en">Grow together</span></a><a href="#sesiones"><b>04</b><span class="es">Sesiones uno a uno</span><span class="en">One-on-one sessions</span></a><a href="#familias"><b>05</b><span class="es">Pareja y familia</span><span class="en">Couples &amp; family</span></a><a href="#empleo"><b>06</b><span class="es">Desarrollo profesional y preparación laboral</span><span class="en">Professional development &amp; job readiness</span></a></nav>
     <div class="pcs" id="programas"><article class="pc" id="impulso">
@@ -2525,7 +2569,7 @@ var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isInter
 c.forEach(function(e,k){e.addEventListener('mouseenter',function(){i=k;cyc()})})})();</script>
 <script>(function(){var q=document.getElementById('qnav'),hd=document.querySelector('header'),d=document.getElementById('descubrir');if(!q||!d)return;
 var as=[].slice.call(q.querySelectorAll('a')),secs=as.map(function(a){return document.querySelector(a.getAttribute('href'))});
-function up(){var y=d.getBoundingClientRect().bottom;var show=y<0;q.classList.toggle('on',show);
+function up(){var y=d.getBoundingClientRect().bottom;var ft=document.querySelector('footer');var show=y<0&&!(ft&&ft.getBoundingClientRect().top<window.innerHeight*.6);q.classList.toggle('on',show);
 var top=(hd&&hd.classList.contains('show'))?hd.getBoundingClientRect().bottom:0;q.style.top=Math.max(0,top)+'px';
 var cur=-1,best=-1e9;secs.forEach(function(s,i){if(!s)return;var t=s.getBoundingClientRect().top;if(t<window.innerHeight*.4&&t>best){best=t;cur=i}});
 as.forEach(function(a,i){var on=i===cur;if(on!==a.classList.contains('cur')){a.classList.toggle('cur',on);if(on&&q.classList.contains('on')){var r=a.offsetLeft-q.querySelector('.qn-in').clientWidth/2+a.offsetWidth/2;q.querySelector('.qn-in').scrollTo({left:r,behavior:'smooth'})}}})}
