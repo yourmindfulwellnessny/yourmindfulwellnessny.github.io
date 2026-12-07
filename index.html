@@ -19,7 +19,7 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@500;600;800&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@500;600;800&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --ivory:#FDFBF8; --cream:#F6F0E8; --wine:#4E1A38; --wine2:#6B2A4E; --gold:#C9A45C; --gold2:#E7D3A6;
@@ -1746,6 +1746,145 @@ footer li,footer p{line-height:1.55}
 .f-soc a[aria-label=Facebook]:hover{background:#0866FF!important}
 .f-soc a[aria-label=WhatsApp]:hover{background:#25D366!important}
 .f-soc a[aria-label=LinkedIn]:hover{background:#0A66C2!important}
+/* ===== WELLNESS STORE · boutique desde cero ===== */
+.bt{--lav:#b256a7;--lav-d:#8e3f86;--lav-l:#f7f0f6;--mint:#75d375;--mint-d:#2e7a38;--ink:#2b1d27;--soft:#6f6470;--line:#ece4ea;--pf:"Playfair Display",Georgia,serif;--cg:"Cormorant Garamond",Georgia,serif;--sans:"Nunito Sans",system-ui,sans-serif;background:#fff;color:var(--ink);font-family:var(--sans);padding-bottom:0!important}
+.bt *{box-sizing:border-box}
+.bt-wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.bt-top{background:var(--lav);color:#fff;text-align:center;font:600 .8rem/1.4 var(--sans);letter-spacing:.03em;padding:9px 16px}
+.bt .bt-bar{position:sticky;top:0;z-index:3;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);color:var(--ink)}
+.bt-bar-in{display:flex;align-items:center;gap:28px;height:72px}
+.bt-name{font:600 1.3rem var(--pf);color:var(--ink);white-space:nowrap}
+.bt-nav{display:flex;gap:26px;margin-left:auto}
+.bt-nav a{font:600 .9rem var(--sans);color:var(--ink);text-decoration:none;border-bottom:1.5px solid transparent;padding:4px 0}
+.bt-nav a:hover{border-bottom-color:var(--lav);color:var(--lav-d)}
+.bt .st-bar-r{display:flex;align-items:center;gap:10px}
+.bt .bt-bar .cart-btn{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.bt .bt-x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:1.5rem;line-height:1;padding:0;display:grid;place-items:center}
+.bt-logo{height:44px;width:auto}
+.bt-kicker{font:700 .74rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--lav-d);margin:0 0 12px}
+.bt-h1{font:500 clamp(3.4rem,7vw,6rem)/.98 var(--pf);font-style:italic;color:var(--lav);margin:0 0 20px}
+.bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf);color:var(--ink);margin:0 0 14px;text-wrap:balance}
+.bt-center{text-align:center}
+.bt-lead{font-size:1.15rem;line-height:1.65;color:var(--soft);max-width:30em;margin:0}
+.bt-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:6px;background:var(--lav);color:#fff;border:1.5px solid var(--lav);font:700 .95rem var(--sans);text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
+.bt-btn:hover{background:var(--lav-d);border-color:var(--lav-d)}
+.bt-btn-line{background:#fff;color:var(--ink);border-color:#d8ccd6}
+.bt-btn-line:hover{background:var(--lav-l);color:var(--lav-d);border-color:var(--lav)}
+.bt-full{width:100%;margin-top:8px;min-height:54px;font-size:1rem}
+.bt-ctas{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 18px}
+.bt-pay{font-size:.84rem;color:var(--soft);margin:0}
+.bt-hero{background:var(--lav-l)}
+.bt-hero-in{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding-top:48px;padding-bottom:56px}
+.bt-hero-ph{margin:0;aspect-ratio:1/1.02;border-radius:8px;overflow:hidden;background:#eee}
+.bt-hero-ph img,.bt-need-i img,.bt-gal-main img,.bt-prog figure>img:first-child,.bt-founder img{width:100%;height:100%;object-fit:cover;display:block}
+.bt-sec{padding-top:88px}
+.bt-need{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px}
+.bt-need-i{text-decoration:none;color:var(--ink);display:block}
+.bt-need-i figure{margin:0 0 16px;aspect-ratio:4/5;border-radius:8px;overflow:hidden;background:#eee}
+.bt-need-i img{transition:transform .8s ease}
+.bt-need-i:hover img{transform:scale(1.04)}
+.bt-aff{font:italic 500 1.55rem var(--pf);color:var(--lav-d);margin:0 0 4px}
+.bt-need-i p:last-child{margin:0;font-weight:600;color:var(--soft)}
+.bt-pdp-bg{margin-top:96px;background:#fbf8fa;border-block:1px solid var(--line);scroll-margin-top:72px}
+.bt-pdp{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;padding-top:56px;padding-bottom:64px;align-items:start}
+.bt-gal-main{margin:0;aspect-ratio:4/3.6;border-radius:8px;overflow:hidden;background:#fff}
+.bt-gal-main img{transition:opacity .3s}
+.bt-gal-main.contain img{object-fit:contain;background:#fff}
+.bt-thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:12px}
+.bt-thumbs button{aspect-ratio:1;padding:0;border:2px solid transparent;border-radius:6px;overflow:hidden;cursor:pointer;background:#fff}
+.bt-thumbs button.on{border-color:var(--lav)}
+.bt-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.bt .bt-buy{background:none;border:0;border-radius:0;display:block;position:sticky;top:96px}
+.bt .bt-buy:hover{transform:none;box-shadow:none}
+.bt-price{margin:0 0 14px;display:flex;align-items:baseline;gap:10px}
+.bt .sc-p{font:600 1.9rem var(--pf);color:var(--ink)}
+.bt-price small{font:700 .8rem var(--sans);color:var(--mint-d)}
+.bt-desc{color:var(--soft);line-height:1.65;margin:0 0 14px}
+.bt-list{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:8px}
+.bt-list li{position:relative;padding-left:24px;font-size:.95rem;line-height:1.5}
+.bt-list li:before{content:"";position:absolute;left:3px;top:.4em;width:11px;height:6px;border-left:2px solid var(--mint-d);border-bottom:2px solid var(--mint-d);transform:rotate(-45deg)}
+.bt-opt{margin-bottom:14px}
+.bt-lbl{display:block;font:700 .74rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-bottom:7px}
+.bt-seg{display:flex;gap:8px;flex-wrap:wrap}
+.bt-seg button{flex:1;min-height:46px;padding:8px 12px;border:1.5px solid #ddd2db;border-radius:6px;background:#fff;color:var(--ink);font:600 .92rem var(--sans);cursor:pointer}
+.bt-seg button b{font-family:var(--pf);font-size:1.1rem;margin-right:4px}
+.bt-seg button.on{border-color:var(--lav);background:var(--lav-l);color:var(--lav-d);box-shadow:inset 0 0 0 1px var(--lav)}
+.bt-note{font-size:.84rem;color:var(--soft);margin:10px 0 8px}
+.bt-link{font:700 .9rem var(--sans);color:var(--lav-d);text-decoration:none;border-bottom:1.5px solid var(--mint)}
+.bt-progs{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:36px}
+.bt .bt-prog{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:90px}
+.bt .bt-prog:hover{transform:none;box-shadow:0 20px 40px rgba(43,29,39,.08)}
+.bt-prog figure{margin:0;position:relative;aspect-ratio:16/11;overflow:hidden;background:#eee}
+.bt-prod{position:absolute;right:18px;bottom:18px;width:96px;border-radius:6px;border:4px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.bt-prog-b{padding:26px 28px 28px;display:flex;flex-direction:column;flex:1}
+.bt-prog h4{font:500 2rem var(--pf);margin:0 0 10px;color:var(--ink)}
+.bt-prog h4 small{font:600 1rem var(--sans);color:var(--soft)}
+.bt-prog-b>p{color:var(--soft);line-height:1.6;margin:0 0 14px}
+.bt-prog-f{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:16px;margin:auto 0 12px}
+.bt-more{display:grid;gap:12px;margin-top:22px}
+.bt .bt-mini{display:flex;flex-direction:row;align-items:center;gap:14px;flex-wrap:wrap;background:#fbf8fa;border:1px solid var(--line);border-radius:8px;padding:14px 18px}
+.bt .bt-mini:hover{transform:none;box-shadow:none}
+.bt-mini>div{flex:1;min-width:220px}
+.bt-mini h5{font:600 1.1rem var(--pf);margin:0}
+.bt-mini p{margin:2px 0 0;font-size:.88rem;color:var(--soft)}
+.bt-mini .sc-p{font-size:1.4rem}
+.bt-mini select{min-height:44px;border:1px solid #ddd2db;border-radius:6px;padding:0 10px;font:600 .9rem var(--sans);background:#fff}
+.bt-mini .qty{display:inline-flex;border:1px solid #ddd2db;border-radius:6px;overflow:hidden;background:#fff}
+.bt-mini .qty button{width:38px;border:0;background:none;font-size:1.1rem;cursor:pointer}
+.bt-mini .qty input{width:42px;border:0;text-align:center;font:700 1rem var(--sans)}
+.bt-gift{margin-top:96px;background:var(--ink);color:#fff;scroll-margin-top:72px}
+.bt-gift-in{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center;padding-top:64px;padding-bottom:64px}
+.bt-gift figure{margin:0;border-radius:8px;overflow:hidden;max-width:400px;box-shadow:0 30px 60px rgba(0,0,0,.35);transform:rotate(-2deg)}
+.bt-gift figure img{width:100%;display:block}
+.bt-gift .bt-kicker{color:var(--mint)}
+.bt-gift .bt-h2{color:#fff}
+.bt-gift p{color:rgba(255,255,255,.8);line-height:1.65}
+.bt-gift .bt-note{color:rgba(255,255,255,.65)}
+.bt-packs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0 8px;max-width:480px}
+.bt-packs button{position:relative;display:flex;flex-direction:column;align-items:center;padding:18px 8px 14px;border:1.5px solid rgba(255,255,255,.3);border-radius:8px;background:transparent;color:#fff;cursor:pointer;font-family:var(--sans);transition:border-color .2s,background .2s}
+.bt-packs button:hover{border-color:var(--mint);background:rgba(255,255,255,.06)}
+.bt-packs b{font:500 2rem/1 var(--pf)}
+.bt-packs span{font-size:.82rem;opacity:.8}
+.bt-packs em{font-style:normal;font-weight:800;margin-top:4px}
+.bt-packs small{position:absolute;top:-10px;background:var(--mint);color:#11360f;font-weight:800;font-size:.68rem;padding:3px 8px;border-radius:4px;white-space:nowrap}
+.bt-founder{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.bt-founder figure{margin:0;aspect-ratio:4/5;border-radius:8px;overflow:hidden}
+.bt-founder>div>p{color:var(--soft);line-height:1.7}
+.bt-founder blockquote{margin:22px 0 26px;padding:0 0 0 18px;border-left:2px solid var(--lav)}
+.bt-founder blockquote p{font:italic 500 1.3rem/1.45 var(--cg);color:var(--ink);margin:0}
+.bt-founder cite{display:block;margin-top:8px;font:700 .82rem var(--sans);font-style:normal;color:var(--soft)}
+.bt-faq{max-width:820px;scroll-margin-top:72px}
+.bt-faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.bt-faq summary{cursor:pointer;list-style:none;font:600 1.05rem var(--sans);padding:16px 30px 16px 0;position:relative}
+.bt-faq summary::-webkit-details-marker{display:none}
+.bt-faq summary:after{content:"+";position:absolute;right:4px;top:12px;font:400 1.5rem var(--sans);color:var(--lav)}
+.bt-faq details[open] summary:after{content:"–"}
+.bt-faq details p{margin:0 0 16px;color:var(--soft);line-height:1.65}
+.bt-end{margin-top:88px;background:var(--lav-l);padding:56px 24px;text-align:center}
+.bt-end p{margin:0;font:italic 500 clamp(1.6rem,3.4vw,2.4rem) var(--pf);color:var(--lav-d)}
+.bt-sticky{display:none}
+.bt-link{align-self:flex-start;display:inline-block}
+section#store.bt .bt-h1{font:italic 500 clamp(58px,7vw,100px)/.98 var(--pf);color:var(--lav)}
+section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
+.bt .bt-end p{text-align:center;max-width:none}
+
+.bt .bt-prog-b>p.bt-aff,.bt .bt-need-i p.bt-aff{color:var(--lav-d);font:italic 500 1.55rem var(--pf);margin:0 0 6px}
+
+@media (max-width:980px){.bt-nav{display:none}.bt-hero-in,.bt-pdp,.bt-gift-in,.bt-founder{grid-template-columns:1fr;gap:36px}.bt .bt-buy{position:static}.bt-gift figure{max-width:300px}}
+@media (max-width:700px){
+ .bt-wrap{padding:0 18px}.bt-bar-in{height:62px;gap:10px}.bt-name{font-size:1.05rem}.bt-logo{height:34px}.bt .bt-x,.bt .bt-bar .cart-btn{width:40px;height:40px}
+ .bt-top{font-size:.72rem}
+ .bt-hero-in{padding-top:22px;padding-bottom:40px}
+ .bt-hero-ph{aspect-ratio:1/0.95}
+ .bt-need{grid-template-columns:1fr;gap:28px}.bt-need-i figure{aspect-ratio:4/3}
+ .bt-sec{padding-top:64px}.bt-pdp-bg,.bt-gift{margin-top:64px}
+ .bt-pdp{padding-top:28px}
+ .bt-progs{grid-template-columns:1fr}
+ .bt-prog-f{flex-wrap:wrap}
+ .bt-sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:85;align-items:center;justify-content:space-between;background:var(--ink);color:#fff;border-radius:10px;padding:8px 8px 8px 18px;box-shadow:0 16px 36px rgba(0,0,0,.25);font:600 .9rem var(--sans)}
+ .bt-sticky.show{display:flex}
+ .bt{padding-bottom:84px!important}
+}
 </style>
 </head>
 <body>
@@ -1842,97 +1981,171 @@ footer li,footer p{line-height:1.55}
 
 <!-- WELLNESS STORE -->
 <!-- EMPRESAS -->
-<section class="store" id="store" aria-label="Wellness Store" hidden>
-  <div class="st-bar"><div class="wrap"><b>Wellness Store</b><div class="st-bar-r"><button type="button" class="cart-btn" data-cart-open aria-label="Carrito / Cart"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5.2 4l.6 3H21l-2.2 8.2a2 2 0 0 1-1.9 1.5H8.6a2 2 0 0 1-2-1.6L4.4 4H2V2h3.2a1 1 0 0 1 1 .8z"/></svg><span class="cart-n" data-cart-count>0</span></button><button type="button" class="st-close" data-store-close><span class="es">Cerrar</span><span class="en">Close</span> ×</button></div></div></div>
-  <div class="wrap">
-    <div class="st-head">
-      <div class="st-intro">
-        <p class="eyebrow">Wellness Store</p>
-        <h2><span class="es">Compra, reserva y paga en un solo lugar</span><span class="en">Shop, book and pay in one place</span></h2>
-        <p class="lead"><span class="es">Productos para tu bienestar y servicios con Mónica. Elige, agrega al carrito y paga con tarjeta (Stripe) o con Zelle.</span><span class="en">Wellness products and services with Mónica. Choose, add to your cart and pay by card (Stripe) or Zelle.</span></p>
+<section class="store bt" id="store" aria-label="Wellness Store" hidden>
+  <div class="bt-top"><span class="es">Regalos con propósito · Entrega local en Wallington, NJ o envío USPS · Pago seguro</span><span class="en">Gifts with purpose · Local delivery in Wallington, NJ or USPS shipping · Secure checkout</span></div>
+  <div class="st-bar bt-bar"><div class="bt-wrap bt-bar-in">
+    <b class="bt-name">Wellness Store</b>
+    <nav class="bt-nav" aria-label="Tienda">
+      <a href="#bt-cajita" data-bt-go><span class="es">La cajita</span><span class="en">The box</span></a>
+      <a href="#bt-programas" data-bt-go><span class="es">Programas</span><span class="en">Programs</span></a>
+      <a href="#bt-regalo" data-bt-go><span class="es">Regalos</span><span class="en">Gifts</span></a>
+      <a href="#bt-faq" data-bt-go><span class="es">Preguntas</span><span class="en">FAQ</span></a>
+    </nav>
+    <div class="st-bar-r">
+      <button type="button" class="cart-btn" data-cart-open aria-label="Carrito / Cart"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5.2 4l.6 3H21l-2.2 8.2a2 2 0 0 1-1.9 1.5H8.6a2 2 0 0 1-2-1.6L4.4 4H2V2h3.2a1 1 0 0 1 1 .8z"/></svg><span class="cart-n" data-cart-count>0</span></button>
+      <button type="button" class="st-close bt-x" data-store-close aria-label="Cerrar / Close">×</button>
+      <img class="bt-logo" src="img/logo.png" alt="Mindful Wellness" width="110" height="46">
+    </div>
+  </div></div>
+
+  <!-- PORTADA -->
+  <div class="bt-hero">
+    <div class="bt-wrap bt-hero-in">
+      <figure class="bt-hero-ph"><img src="img/store/cajita-moni.jpg" alt="Mónica Villalba con la cajita ¿Qué necesitas escuchar hoy? el día del lanzamiento" style="object-position:55% 30%"></figure>
+      <div class="bt-hero-t">
+        <p class="bt-kicker">Mindful Wellness by Mónica Villalba</p>
+        <h2 class="bt-h1"><span class="es">Me escojo.</span><span class="en">I choose me.</span></h2>
+        <p class="bt-lead"><span class="es">Herramientas y programas creados por Mónica para que te cuides, inviertas en ti y avances con propósito.</span><span class="en">Tools and programs created by Mónica so you can care for yourself, invest in yourself and move forward with purpose.</span></p>
+        <div class="bt-ctas"><a class="bt-btn" href="#bt-cajita" data-bt-go><span class="es">Comprar la cajita</span><span class="en">Shop the box</span></a><a class="bt-btn bt-btn-line" href="#bt-programas" data-bt-go><span class="es">Ver programas</span><span class="en">See programs</span></a></div>
+        <p class="bt-pay"><span class="es">Tarjeta, Apple Pay o Google Pay con Stripe · Zelle · Cuotas con Klarna o Affirm en programas</span><span class="en">Card, Apple Pay or Google Pay via Stripe · Zelle · Klarna or Affirm installments on programs</span></p>
       </div>
-      <video class="st-vid" src="img/mi-historia.mp4" poster="img/mi-historia.jpg" autoplay muted loop playsinline preload="none" aria-label="Mónica presentando la cajita (sin sonido)"></video>
-      <div class="pay-badges"><span><span class="es">Tarjeta · Stripe</span><span class="en">Card · Stripe</span></span><span>Zelle</span><button type="button" class="btn btn-wine st-view" data-cart-open><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5.2 4l.6 3H21l-2.2 8.2a2 2 0 0 1-1.9 1.5H8.6a2 2 0 0 1-2-1.6L4.4 4H2V2h3.2a1 1 0 0 1 1 .8z"/></svg>&nbsp;<span class="es">Ver carrito</span><span class="en">View cart</span> (<b data-cart-count>0</b>)</button></div>
     </div>
-    <div class="st-tabs" role="tablist" aria-label="Wellness Store">
-      <button type="button" class="on" data-kind="all"><span class="es">Todo</span><span class="en">All</span></button>
-      <button type="button" data-kind="producto"><span class="es">Productos</span><span class="en">Products</span></button>
-      <button type="button" data-kind="servicio"><span class="es">Servicios y sesiones</span><span class="en">Services &amp; sessions</span></button>
-      <button type="button" data-kind="evento"><span class="es">Eventos</span><span class="en">Events</span></button>
-    </div>
-    <div class="st-grid">
-      <article class="sc" data-kind="producto" data-id="cajita">
-        <div class="sc-img" style="background-image:url(img/cajita.jpg)"><span class="sc-tag"><span class="es">Producto</span><span class="en">Product</span></span></div>
-        <div class="sc-b">
-          <h3><span class="es">Cajita ¿Qué necesitas escuchar hoy?</span><span class="en">What do you need to hear today? box</span></h3>
-          <p><span class="es">31 mensajes para acompañar tu día, uno para cada día del mes.</span><span class="en">31 messages to support your day, one for each day of the month.</span></p>
-          <label><span class="es">Cantidad</span><span class="en">Quantity</span><select data-opt="pack"><option value="1">1 cajita · $25</option><option value="2">2 cajitas · $45</option><option value="3">3 cajitas · $65</option></select></label>
-          <label><span class="es">Entrega</span><span class="en">Delivery</span><select data-opt="ship"><option value="local" data-es="Recoger o entrega local (Wallington, NJ)" data-en="Pickup or local delivery (Wallington, NJ)">Recoger o entrega local (Wallington, NJ)</option><option value="envio" data-es="Envío por correo USPS (se suma al pagar)" data-en="USPS shipping (added at checkout)">Envío por correo USPS (se suma al pagar)</option></select></label>
-          <div class="sc-f"><b class="sc-p" data-price>$25</b><button type="button" class="btn btn-wine" data-add><span class="es">Agregar al carrito</span><span class="en">Add to cart</span></button></div>
-          <a class="sc-more" href="https://www.mindfulbymonica.com/cajita/"><span class="es">Ver la cajita completa →</span><span class="en">See the full box →</span></a>
-        </div>
-      </article>
-      <article class="sc" data-kind="servicio" data-id="sesion">
-        <div class="sc-img" style="background-image:url(img/monica-sesion.jpg);background-position:center 25%"><span class="sc-tag"><span class="es">Sesión</span><span class="en">Session</span></span></div>
-        <div class="sc-b">
-          <h3><span class="es">Sesión individual con Mónica</span><span class="en">One-on-one session with Mónica</span></h3>
-          <p><span class="es">60 minutos de coaching uno a uno, virtual o presencial, sobre el tema que necesites trabajar.</span><span class="en">60 minutes of one-on-one coaching, virtual or in person, on what you need to work on.</span></p>
-          <label><span class="es">Número de sesiones</span><span class="en">Number of sessions</span><span class="qty"><button type="button" data-q="-1" aria-label="Menos">−</button><input data-opt="qty" type="number" value="1" min="1" max="12" inputmode="numeric" aria-label="Número de sesiones"><button type="button" data-q="1" aria-label="Más">+</button></span></label>
-          <label><span class="es">Modalidad</span><span class="en">Format</span><select data-opt="mode"><option value="virtual">Virtual</option><option value="presencial" data-es="Presencial" data-en="In person">Presencial</option></select></label>
-          <div class="sc-f"><b class="sc-p" data-price>$75</b><button type="button" class="btn btn-wine" data-add><span class="es">Reservar mi tiempo</span><span class="en">Book my time</span></button></div>
-          <a class="sc-more" href="#sesiones"><span class="es">Temas que trabajamos →</span><span class="en">Topics we work on →</span></a>
-        </div>
-      </article>
-      <article class="sc" data-kind="servicio" data-id="evolucion">
-        <div class="sc-img" style="background-image:url(img/workbook.jpg)"><span class="sc-tag"><span class="es">Mentoría</span><span class="en">Mentoring</span></span></div>
-        <div class="sc-b">
-          <h3><span class="es">Evolución · Mentoría profunda</span><span class="en">Evolución · In-depth mentoring</span></h3>
-          <p><span class="es">Programa completo para identificar tus habilidades, fortalezas y áreas de mejora, y avanzar con claridad en lo personal y en tus proyectos.</span><span class="en">Full program to identify your skills, strengths and areas for growth, and move forward with clarity personally and in your projects.</span></p>
-          <div class="sc-f"><b class="sc-p">$600</b><button type="button" class="btn btn-wine" data-add><span class="es">Agregar al carrito</span><span class="en">Add to cart</span></button></div>
-          <a class="sc-more" href="https://www.mindfulbymonica.com/evolucion/"><span class="es">Ver el programa completo →</span><span class="en">See the full program →</span></a>
-        </div>
-      </article>
-      <article class="sc" data-kind="servicio" data-id="impulso">
-        <div class="sc-img" style="background-image:url(img/impulso.jpg)"><span class="sc-tag"><span class="es">Curso</span><span class="en">Course</span></span></div>
-        <div class="sc-b">
-          <h3>Impulso</h3>
-          <p><span class="es">Curso para usar tus habilidades y fortalezas y reactivar los proyectos que se han quedado estancados.</span><span class="en">A course to use your skills and strengths and reactivate stalled projects.</span></p>
-          <div class="sc-f"><b class="sc-p">$375</b><button type="button" class="btn btn-wine" data-add><span class="es">Agregar al carrito</span><span class="en">Add to cart</span></button></div>
-          <a class="sc-more" href="https://www.mindfulbymonica.com/impulso/"><span class="es">Ver el curso →</span><span class="en">See the course →</span></a>
-        </div>
-      </article>
-      <article class="sc" data-kind="servicio" data-id="emprendedores">
-        <div class="sc-img" style="background-image:url(img/mujeres-grupo.jpg);background-position:center 30%"><span class="sc-tag"><span class="es">Programa · 8 semanas</span><span class="en">Program · 8 weeks</span></span></div>
-        <div class="sc-b">
-          <h3><span class="es">Crezcamos juntas</span><span class="en">Let’s grow together</span></h3>
-          <p><span class="es">Programa para emprendedoras: encuentros de crecimiento para fortalecer tu negocio, atraer más clientes y aumentar tus ingresos.</span><span class="en">Program for women entrepreneurs: growth gatherings to strengthen your business, attract more clients and increase your income.</span></p>
-          <div class="sc-f"><b class="sc-p">$697</b><button type="button" class="btn btn-wine" data-add><span class="es">Agregar al carrito</span><span class="en">Add to cart</span></button></div>
-          <a class="sc-more" href="#emprendedores"><span class="es">Ver el programa →</span><span class="en">See the program →</span></a>
-        </div>
-      </article>
-      <article class="sc" data-kind="evento" data-id="florecer" data-until="2026-11-21T18:30:00-05:00">
-        <div class="sc-img" style="background-image:url(img/jardin-real.jpg)"><span class="sc-tag"><span class="es">Evento · 21 nov</span><span class="en">Event · Nov 21</span></span></div>
-        <div class="sc-b">
-          <h3>Florecer en Gratitud</h3>
-          <p><span class="es">Encuentro en el Salón Elite de Wallington, NJ, el sábado 21 de noviembre de 2026. Tu contribución cubre tu lugar y el de tu invitada.</span><span class="en">Gathering at Salón Elite in Wallington, NJ, on Saturday, November 21, 2026. Your contribution covers you and your guest.</span></p>
-          <div class="sc-f"><b class="sc-p">$50</b><button type="button" class="btn btn-wine" data-add><span class="es">Reservar mi lugar</span><span class="en">Save my spot</span></button></div>
-          <a class="sc-more" href="https://www.mindfulbymonica.com/jardin-mentespoderosas/florecer/"><span class="es">Ver el evento →</span><span class="en">See the event →</span></a>
-        </div>
-      </article>
-    </div>
-    <details class="compare">
-      <summary><span class="es">Compara los servicios</span><span class="en">Compare services</span></summary>
-      <div class="cmp-wrap"><table>
-        <thead><tr><th></th><th><span class="es">Sesión individual</span><span class="en">Single session</span></th><th>Impulso</th><th>Evolución</th></tr></thead>
-        <tbody>
-          <tr><th><span class="es">Para qué</span><span class="en">What for</span></th><td><span class="es">Un tema puntual que quieres trabajar hoy</span><span class="en">A specific topic you want to work on today</span></td><td><span class="es">Retomar proyectos estancados</span><span class="en">Restart stalled projects</span></td><td><span class="es">Claridad profunda en lo personal y en tus proyectos</span><span class="en">Deep clarity, personally and in your projects</span></td></tr>
-          <tr><th><span class="es">Formato</span><span class="en">Format</span></th><td><span class="es">60 min · virtual o presencial</span><span class="en">60 min · virtual or in person</span></td><td><span class="es">Mentoría uno a uno · 5 semanas</span><span class="en">One-on-one mentoring · 5 weeks</span></td><td><span class="es">Mentoría uno a uno · 8 semanas</span><span class="en">One-on-one mentoring · 8 weeks</span></td></tr>
-          
-          <tr><th></th><td><button type="button" class="link" data-add-id="sesion"><span class="es">Reservar</span><span class="en">Book</span></button></td><td><button type="button" class="link" data-add-id="impulso"><span class="es">Agregar</span><span class="en">Add</span></button></td><td><button type="button" class="link" data-add-id="evolucion"><span class="es">Agregar</span><span class="en">Add</span></button></td></tr>
-        </tbody></table></div>
-    </details>
-    
   </div>
+
+  <!-- COMPRA SEGÚN TU INTENCIÓN -->
+  <div class="bt-wrap bt-sec">
+    <h3 class="bt-h2 bt-center"><span class="es">¿Qué eliges hoy para ti?</span><span class="en">What do you choose for yourself today?</span></h3>
+    <div class="bt-need">
+      <a href="#bt-cajita" data-bt-go class="bt-need-i"><figure><img src="img/store/cajita-lanzamiento.jpg" alt="Mujeres con Propósito con sus cajitas" loading="lazy" style="object-position:center 45%"></figure><p class="bt-aff"><span class="es">Cuido de mí</span><span class="en">I take care of me</span></p><p><span class="es">Una pausa diaria · La cajita</span><span class="en">A daily pause · The box</span></p></a>
+      <a href="#bt-impulso" data-bt-go class="bt-need-i"><figure><img src="img/monica-azul.jpg" alt="Mónica Villalba presentando" loading="lazy" style="object-position:center 15%"></figure><p class="bt-aff"><span class="es">Invierto en mí</span><span class="en">I invest in me</span></p><p><span class="es">Retomar mi proyecto · Impulso</span><span class="en">Restart my project · Impulso</span></p></a>
+      <a href="#bt-evolucion" data-bt-go class="bt-need-i"><figure><img src="img/monica-blanco.jpg" alt="Mónica Villalba en el jardín" loading="lazy" style="object-position:center 12%"></figure><p class="bt-aff"><span class="es">Me escojo</span><span class="en">I choose me</span></p><p><span class="es">Claridad y un plan · Evolución</span><span class="en">Clarity and a plan · Evolución</span></p></a>
+    </div>
+  </div>
+
+  <!-- LA CAJITA (página de producto) -->
+  <div class="bt-pdp-bg" id="bt-cajita">
+    <div class="bt-wrap bt-pdp">
+      <div class="bt-gal">
+        <figure class="bt-gal-main"><img id="btMain" src="img/store/cajita-lanzamiento.jpg" alt="Lanzamiento de la cajita ¿Qué necesitas escuchar hoy?" style="object-position:center 40%"></figure>
+        <div class="bt-thumbs" role="list">
+          <button type="button" class="on" data-src="img/store/cajita-lanzamiento.jpg" data-pos="center 40%" aria-label="Foto del lanzamiento"><img src="img/store/cajita-lanzamiento.jpg" alt=""></button>
+          <button type="button" data-src="img/cajita.jpg" data-pos="center" aria-label="Portada de la cajita"><img src="img/cajita.jpg" alt=""></button>
+          <button type="button" data-src="img/cajita-tienda.jpg" data-pos="center" aria-label="Uno de los mensajes"><img src="img/cajita-tienda.jpg" alt=""></button>
+          <button type="button" data-src="img/store/cajita-dedicatoria.jpg" data-pos="center" aria-label="Tarjeta de dedicatoria"><img src="img/store/cajita-dedicatoria.jpg" alt=""></button>
+          <button type="button" data-src="img/store/cajita-acompana.jpg" data-pos="center" aria-label="Tarjeta con código QR"><img src="img/store/cajita-acompana.jpg" alt=""></button>
+        </div>
+      </div>
+      <article class="sc bt-buy" data-kind="producto" data-id="cajita">
+        <p class="bt-kicker"><span class="es">Cuido de mí · Edición Mujeres con Propósito</span><span class="en">I take care of me · Mujeres con Propósito edition</span></p>
+        <h3 class="bt-h2"><span class="es">Cajita ¿Qué necesitas escuchar hoy?</span><span class="en">“What do you need to hear today?” box</span></h3>
+        <p class="bt-price"><b class="sc-p" data-price>$25</b> <small data-bt-save></small></p>
+        <p class="bt-desc"><span class="es">31 mensajes para acompañar tu día, uno para cada día del mes. Ábrela, respira, recibe tu mensaje y elige cómo quieres vivir hoy.</span><span class="en">31 messages to walk with you, one for each day of the month. Open it, breathe, receive your message and choose how you want to live today.</span></p>
+        <ul class="bt-list">
+          <li><span class="es">31 mensajes para tus días de crecimiento, enfoque, bienestar y propósito</span><span class="en">31 messages for your days of growth, focus, well-being and purpose</span></li>
+          <li><span class="es">Tarjeta de dedicatoria para regalarla con tus palabras</span><span class="en">A dedication card to give it with your own words</span></li>
+          <li><span class="es">Código QR con un video de instrucciones para usarla</span><span class="en">QR code with an instruction video on how to use it</span></li>
+        </ul>
+        <div class="bt-opt"><span class="bt-lbl"><span class="es">Idioma</span><span class="en">Language</span></span>
+          <div class="bt-seg" data-bt-seg="lang"><button type="button" class="on" data-v="es">Español</button><button type="button" data-v="en">English</button></div>
+          <select data-opt="lang" hidden><option value="es">Español</option><option value="en">English</option></select></div>
+        <div class="bt-opt"><span class="bt-lbl"><span class="es">Cantidad</span><span class="en">Quantity</span></span>
+          <div class="bt-seg bt-seg3" data-bt-seg="pack"><button type="button" class="on" data-v="1"><b>1</b> $25</button><button type="button" data-v="2"><b>2</b> $45</button><button type="button" data-v="3"><b>3</b> $65</button></div>
+          <select data-opt="pack" hidden><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></div>
+        <div class="bt-opt"><span class="bt-lbl"><span class="es">Entrega</span><span class="en">Delivery</span></span>
+          <div class="bt-seg" data-bt-seg="ship"><button type="button" class="on" data-v="local"><span class="es">Recoger o entrega local</span><span class="en">Pickup or local delivery</span></button><button type="button" data-v="envio"><span class="es">Envío USPS</span><span class="en">USPS shipping</span></button></div>
+          <select data-opt="ship" hidden><option value="local">local</option><option value="envio">envio</option></select></div>
+        <button type="button" class="bt-btn bt-full" data-add><span class="es">Agregar al carrito</span><span class="en">Add to cart</span></button>
+        <p class="bt-note"><span class="es">Recoges en Wallington, NJ o te la llevamos cerca. El envío USPS se suma al pagar.</span><span class="en">Pick up in Wallington, NJ or we deliver nearby. USPS shipping is added at checkout.</span></p>
+        <a class="bt-link" href="https://www.mindfulbymonica.com/cajita/"><span class="es">Conoce la cajita completa →</span><span class="en">Learn more about the box →</span></a>
+      </article>
+    </div>
+  </div>
+
+  <!-- PROGRAMAS -->
+  <div class="bt-wrap bt-sec" id="bt-programas">
+    <p class="bt-kicker bt-center"><span class="es">Mentoría uno a uno con Mónica</span><span class="en">One-on-one mentoring with Mónica</span></p>
+    <h3 class="bt-h2 bt-center"><span class="es">Invierte en ti con un acompañamiento real</span><span class="en">Invest in yourself with real guidance</span></h3>
+    <div class="bt-progs">
+      <article class="sc bt-prog" data-kind="servicio" data-id="impulso" id="bt-impulso">
+        <figure><img src="img/monica-azul.jpg" alt="Mónica Villalba" loading="lazy" style="object-position:center 6%"><img class="bt-prod" src="img/impulso.jpg" alt="Workbook IMPULSO" loading="lazy"></figure>
+        <div class="bt-prog-b">
+          <p class="bt-aff"><span class="es">Invierto en mí</span><span class="en">I invest in me</span></p>
+          <h4>Impulso <small><span class="es">· 5 semanas</span><span class="en">· 5 weeks</span></small></h4>
+          <p><span class="es">Para recuperar tu confianza, ganar claridad y volver a avanzar en ese proyecto que llevas en el corazón.</span><span class="en">To rebuild your confidence, gain clarity and move forward again on the project that lives in your heart.</span></p>
+          <ul class="bt-list"><li><span class="es">5 sesiones individuales de 60 minutos</span><span class="en">5 one-on-one 60-minute sessions</span></li><li><span class="es">Workbook IMPULSO exclusivo</span><span class="en">Exclusive IMPULSO workbook</span></li><li><span class="es">Plan de 90 días para sostener tus avances</span><span class="en">90-day plan to sustain your progress</span></li></ul>
+          <div class="bt-prog-f"><b class="sc-p">$375</b><button type="button" class="bt-btn" data-add><span class="es">Agregar al carrito</span><span class="en">Add to cart</span></button></div>
+          <a class="bt-link" href="https://www.mindfulbymonica.com/impulso/"><span class="es">Ver el programa →</span><span class="en">See the program →</span></a>
+        </div>
+      </article>
+      <article class="sc bt-prog" data-kind="servicio" data-id="evolucion" id="bt-evolucion">
+        <figure><img src="img/monica-blanco.jpg" alt="Mónica Villalba" loading="lazy" style="object-position:center 12%"><img class="bt-prod" src="img/workbook.jpg" alt="Cuaderno Evolución" loading="lazy"></figure>
+        <div class="bt-prog-b">
+          <p class="bt-aff"><span class="es">Me escojo</span><span class="en">I choose me</span></p>
+          <h4>Evolución <small><span class="es">· 8 semanas</span><span class="en">· 8 weeks</span></small></h4>
+          <p><span class="es">Para pasar de “sé que puedo más” a un plan claro que ya estás viviendo. Tres fases: Claridad, Confianza y Propósito.</span><span class="en">To go from “I know I can do more” to a clear plan you are already living. Three phases: Clarity, Confidence and Purpose.</span></p>
+          <ul class="bt-list"><li><span class="es">8 sesiones individuales de 60 minutos</span><span class="en">8 one-on-one 60-minute sessions</span></li><li><span class="es">Cuaderno Evolución exclusivo</span><span class="en">Exclusive Evolución workbook</span></li><li><span class="es">Seguimiento semanal y plan a tu medida</span><span class="en">Weekly follow-up and a tailored plan</span></li></ul>
+          <div class="bt-prog-f"><b class="sc-p">$600</b><button type="button" class="bt-btn" data-add><span class="es">Agregar al carrito</span><span class="en">Add to cart</span></button></div>
+          <p class="bt-note"><span class="es">Disponible en cuotas con Klarna o Affirm.</span><span class="en">Available in installments with Klarna or Affirm.</span></p>
+          <a class="bt-link" href="https://www.mindfulbymonica.com/evolucion/"><span class="es">Ver el programa completo →</span><span class="en">See the full program →</span></a>
+        </div>
+      </article>
+    </div>
+    <div class="bt-more">
+      <article class="sc bt-mini" data-kind="servicio" data-id="sesion">
+        <div><h5><span class="es">Sesión individual · 60 min</span><span class="en">One-on-one session · 60 min</span></h5><p><span class="es">Un tema puntual, virtual o presencial.</span><span class="en">One specific topic, virtual or in person.</span></p></div>
+        <span class="qty"><button type="button" data-q="-1" aria-label="Menos">−</button><input data-opt="qty" type="number" value="1" min="1" max="12" inputmode="numeric" aria-label="Número de sesiones"><button type="button" data-q="1" aria-label="Más">+</button></span>
+        <select data-opt="mode" aria-label="Modalidad"><option value="virtual">Virtual</option><option value="presencial" data-es="Presencial" data-en="In person">Presencial</option></select>
+        <b class="sc-p" data-price>$75</b><button type="button" class="bt-btn bt-btn-line" data-add><span class="es">Reservar</span><span class="en">Book</span></button>
+      </article>
+      <article class="sc bt-mini" data-kind="servicio" data-id="emprendedores">
+        <div><h5><span class="es">Crezcamos juntas · 8 semanas</span><span class="en">Let’s grow together · 8 weeks</span></h5><p><span class="es">Programa para emprendedoras. Cuotas con Klarna o Affirm.</span><span class="en">Program for women entrepreneurs. Klarna or Affirm installments.</span></p></div>
+        <b class="sc-p">$697</b><button type="button" class="bt-btn bt-btn-line" data-add><span class="es">Agregar</span><span class="en">Add</span></button>
+      </article>
+    </div>
+  </div>
+
+  <!-- REGALO -->
+  <div class="bt-gift" id="bt-regalo">
+    <div class="bt-wrap bt-gift-in">
+      <figure><img src="img/store/cajita-dedicatoria.jpg" alt="Tarjeta de dedicatoria de la cajita" loading="lazy"></figure>
+      <div>
+        <p class="bt-kicker"><span class="es">Regala bienestar</span><span class="en">Give well-being</span></p>
+        <h3 class="bt-h2"><span class="es">Un regalo que se abre todos los días</span><span class="en">A gift that opens every day</span></h3>
+        <p><span class="es">Cada cajita trae una tarjeta de dedicatoria para que escribas tus palabras. Para tu mamá, tu hermana, tu amiga o tu equipo de trabajo.</span><span class="en">Each box includes a dedication card for your own words. For your mom, your sister, your friend or your team.</span></p>
+        <div class="bt-packs">
+          <button type="button" data-bt-pack="1"><b>1</b><span><span class="es">cajita</span><span class="en">box</span></span><em>$25</em></button>
+          <button type="button" data-bt-pack="2"><b>2</b><span><span class="es">cajitas</span><span class="en">boxes</span></span><em>$45</em><small><span class="es">Ahorras $5</span><span class="en">Save $5</span></small></button>
+          <button type="button" data-bt-pack="3"><b>3</b><span><span class="es">cajitas</span><span class="en">boxes</span></span><em>$65</em><small><span class="es">Ahorras $10</span><span class="en">Save $10</span></small></button>
+        </div>
+        <p class="bt-note"><span class="es">¿Más de 3 para tu empresa o tu grupo? Escríbenos por WhatsApp: 201-679-9969.</span><span class="en">More than 3 for your company or group? Message us on WhatsApp: 201-679-9969.</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MÓNICA -->
+  <div class="bt-wrap bt-sec bt-founder">
+    <figure><img src="img/m-retrato.jpg" alt="Mónica Villalba" loading="lazy" style="object-position:center 30%"></figure>
+    <div>
+      <p class="bt-kicker"><span class="es">Quién está detrás</span><span class="en">Who is behind it</span></p>
+      <h3 class="bt-h2"><span class="es">Hola, soy Mónica Villalba</span><span class="en">Hi, I’m Mónica Villalba</span></h3>
+      <p><span class="es">Health &amp; Wellness Coach certificada y formadora de Community Health Workers, con más de 25 años acompañando a personas, familias y equipos. Creé cada producto de esta tienda para que cuidarte sea un hábito, no un lujo.</span><span class="en">Certified Health &amp; Wellness Coach and Community Health Worker trainer, with more than 25 years supporting people, families and teams. I created every product in this store so self-care becomes a habit, not a luxury.</span></p>
+      <blockquote><p><span class="es">“Te hace sentir bienvenida y escuchada, sin juicio. Si estás lista para dar el siguiente paso hacia tus metas, Mónica es tu persona.”</span><span class="en">“She makes you feel welcome and listened to without judgement. If you are ready to take the next step towards your goals, Monica is your person.”</span></p><cite>Lynda Lawrence · <span class="es">Cofundadora, Yoga Share</span><span class="en">Co-Founder, Yoga Share</span></cite></blockquote>
+      <a class="bt-btn bt-btn-line" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ30Afns7x8yGQ702CVPW83g4ysUl9eOyE8bZS_6DDgQaTE1PfDGru5mgTbd0sEgRYm295PrZMOF" target="_blank" rel="noopener"><span class="es">Conversación gratuita de 20 minutos</span><span class="en">Free 20-minute conversation</span></a>
+    </div>
+  </div>
+
+  <!-- PREGUNTAS -->
+  <div class="bt-wrap bt-sec bt-faq" id="bt-faq">
+    <h3 class="bt-h2 bt-center"><span class="es">Preguntas frecuentes</span><span class="en">Frequently asked questions</span></h3>
+    <details><summary><span class="es">¿En qué idiomas está la cajita?</span><span class="en">What languages is the box in?</span></summary><p><span class="es">En español y en inglés. Eliges el idioma antes de agregarla al carrito.</span><span class="en">Spanish and English. Choose the language before adding it to your cart.</span></p></details>
+    <details><summary><span class="es">¿Cómo la recibo?</span><span class="en">How do I get it?</span></summary><p><span class="es">Puedes recogerla en Wallington, NJ, recibirla con entrega local o por correo USPS. El envío se suma al pagar con tarjeta; si pagas por Zelle te confirmamos el costo por WhatsApp.</span><span class="en">Pick it up in Wallington, NJ, get local delivery or USPS mail. Shipping is added at card checkout; if you pay by Zelle we confirm the cost on WhatsApp.</span></p></details>
+    <details><summary><span class="es">¿Cómo puedo pagar?</span><span class="en">How can I pay?</span></summary><p><span class="es">Con tarjeta, Apple Pay o Google Pay en el pago seguro de Stripe, o por Zelle a Mindful Wellness &amp; Coaching LLC. Los programas también se pueden pagar en cuotas con Klarna o Affirm.</span><span class="en">By card, Apple Pay or Google Pay through Stripe’s secure checkout, or by Zelle to Mindful Wellness &amp; Coaching LLC. Programs can also be paid in installments with Klarna or Affirm.</span></p></details>
+    <details><summary><span class="es">¿Qué pasa después de comprar un programa?</span><span class="en">What happens after I buy a program?</span></summary><p><span class="es">Mónica te contacta para agendar tu primera sesión, virtual o presencial.</span><span class="en">Mónica contacts you to schedule your first session, virtual or in person.</span></p></details>
+  </div>
+
+  <div class="bt-end"><p><span class="es">Cuido de mí. Invierto en mí. Me escojo.</span><span class="en">I take care of me. I invest in me. I choose me.</span></p></div>
+
+  <div class="bt-sticky" id="btSticky"><span><b data-cart-count>0</b> <span class="es">en tu carrito</span><span class="en">in your cart</span></span><button type="button" class="bt-btn" data-cart-open><span class="es">Pagar</span><span class="en">Checkout</span></button></div>
 </section>
 
 <!-- CARRITO -->
@@ -2372,13 +2585,13 @@ footer li,footer p{line-height:1.55}
     function money(n){return '$'+n.toLocaleString('en-US');}
     function lineFrom(id,card){
       var o={id:id};
-      if(id==='cajita'){var p=+card.querySelector('[data-opt=pack]').value,sh=card.querySelector('[data-opt=ship]').value;o.qty=p;o.ship=sh;o.price=PACK[p];o.link=CAJ[sh+p];}
+      if(id==='cajita'){var p=+card.querySelector('[data-opt=pack]').value,sh=card.querySelector('[data-opt=ship]').value;o.qty=p;o.ship=sh;var lg=card.querySelector('[data-opt=lang]');o.lang=lg?lg.value:'';o.price=PACK[p];o.link=CAJ[sh+p];}
       else if(id==='sesion'){var q=card?Math.max(1,Math.min(12,+card.querySelector('[data-opt=qty]').value||1)):1,md=card?card.querySelector('[data-opt=mode]').value:'virtual';o.qty=q;o.mode=md;o.price=75*q;o.link=PRODUCTS.sesion.link;}
       else{o.qty=1;o.price=PRODUCTS[id].unit;o.link=PRODUCTS[id].link;}
       return o;
     }
     function label(o){var l=L(),n=PRODUCTS[o.id].n[l],d='';
-      if(o.id==='cajita')d=o.qty+(l?' box(es) · ':' cajita(s) · ')+(o.ship==='envio'?(l?'USPS shipping':'envío USPS'):(l?'pickup/local':'recoger/local'));
+      if(o.id==='cajita')d=o.qty+(l?' box(es) · ':' cajita(s) · ')+(o.ship==='envio'?(l?'USPS shipping':'envío USPS'):(l?'pickup/local':'recoger/local'));if(o.id==='cajita'&&o.lang)d+=' · '+(o.lang==='en'?'English':'Español');
       if(o.id==='sesion')d=o.qty+(l?' session(s) · ':' sesión(es) · ')+(o.mode==='presencial'?(l?'in person':'presencial'):'virtual');
       return {n:n,d:d};}
     function render(){
@@ -2422,7 +2635,7 @@ footer li,footer p{line-height:1.55}
       if(c.dataset.id==='sesion')p.textContent=money(75*Math.max(1,Math.min(12,+c.querySelector('[data-opt=qty]').value||1)));});});});
     // pestañas de la tienda
     var tabs=document.querySelectorAll('.st-tabs button');
-    function kind(k){tabs.forEach(function(b){b.classList.toggle('on',b.dataset.kind===k);});
+    function kind(k){if(!tabs.length){var pg=document.getElementById(k==='producto'?'bt-cajita':'bt-programas');if(pg)setTimeout(function(){pg.scrollIntoView({block:'start'});},60);return;}tabs.forEach(function(b){b.classList.toggle('on',b.dataset.kind===k);});
       document.querySelectorAll('.sc').forEach(function(c){c.hidden=c.dataset.expired==='1'||!(k==='all'||c.dataset.kind===k);});}
     tabs.forEach(function(b){b.addEventListener('click',function(){kind(b.dataset.kind);});});
     document.querySelectorAll('[data-store-tab]').forEach(function(a){a.addEventListener('click',function(){kind(a.dataset.storeTab);});});
@@ -2437,6 +2650,35 @@ footer li,footer p{line-height:1.55}
     render();
   })();
 
+
+  // ===== Wellness Store boutique: interacción =====
+  (function(){
+    var st=document.getElementById('store'); if(!st||!st.classList.contains('bt'))return;
+    var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function go(id){var t=document.getElementById(id);if(t)t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});}
+    st.querySelectorAll('[data-bt-go]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();go(a.getAttribute('href').slice(1));});});
+    // galería de la cajita
+    var main=document.getElementById('btMain'),gm=main&&main.parentNode;
+    st.querySelectorAll('.bt-thumbs button').forEach(function(b){b.addEventListener('click',function(){
+      st.querySelectorAll('.bt-thumbs button').forEach(function(x){x.classList.toggle('on',x===b);});
+      main.style.opacity=0;setTimeout(function(){main.src=b.dataset.src;main.style.objectPosition=b.dataset.pos||'center';gm.classList.toggle('contain',b.dataset.pos==='center');main.style.opacity=1;},180);});});
+    // botones de opciones -> selects ocultos que usa el carrito
+    var card=st.querySelector('.sc[data-id="cajita"]'),save=st.querySelector('[data-bt-save]');
+    var SAVE={1:'',2:['Ahorras $5','You save $5'],3:['Ahorras $10','You save $10']};
+    function L(){return document.documentElement.getAttribute('data-lang')==='en'?1:0;}
+    function upd(){var p=card.querySelector('[data-opt=pack]').value;save.textContent=SAVE[p]?SAVE[p][L()]:'';}
+    st.querySelectorAll('[data-bt-seg]').forEach(function(g){var sel=card.querySelector('[data-opt="'+g.dataset.btSeg+'"]');
+      g.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){g.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b);});sel.value=b.dataset.v;sel.dispatchEvent(new Event('change'));upd();});});});
+    // paquetes de regalo
+    st.querySelectorAll('[data-bt-pack]').forEach(function(b){b.addEventListener('click',function(){
+      var btn=st.querySelector('[data-bt-seg="pack"] button[data-v="'+b.dataset.btPack+'"]');if(btn)btn.click();card.querySelector('[data-add]').click();});});
+    document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setTimeout(upd,0);});});
+    // barra fija en celular
+    var sticky=document.getElementById('btSticky'),tot=document.getElementById('cartTotal');
+    function sync(){var n=0;try{n=(JSON.parse(localStorage.getItem('mw-cart')||'[]')||[]).length;}catch(e){}if(sticky)sticky.classList.toggle('show',n>0);}
+    if(tot&&'MutationObserver' in window)new MutationObserver(sync).observe(tot,{childList:true,characterData:true,subtree:true});
+    sync();
+  })();
 
   // Wellness Store: se abre solo al hacer clic
   (function(){
