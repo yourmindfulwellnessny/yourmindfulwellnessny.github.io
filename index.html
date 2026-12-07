@@ -1907,6 +1907,57 @@ footer li,footer p{line-height:1.55}
   .ws-sticky.show{display:flex}
   .ws{padding-bottom:90px!important}
 }
+
+/* ===== variante boutique ===== */
+.ws{background:#fff}
+.ws-hero{background:#fff}
+.ws-hero-in{grid-template-columns:1fr 1fr;gap:70px;padding-top:70px;padding-bottom:80px}
+.ws-hero-m{min-height:0}
+.ws-ph-main{position:relative;width:100%;aspect-ratio:4/5;border-radius:4px;box-shadow:none}
+.ws-rot{color:var(--lav);font-size:clamp(3rem,6vw,5rem)}
+.ws-eyebrow{letter-spacing:.24em;font-size:.72rem;color:#8a7d86}
+.ws-trust li:before{background:var(--lav)}
+.ws-marquee{background:#fff;color:var(--lav);border-block:1px solid #eee;padding:22px 0}
+.ws-mq-track{font-size:1.25rem;animation-duration:60s}
+.ws-mq-track i{background:var(--mint);width:6px;height:6px}
+.ws-shop-h{padding-top:90px}
+.ws .st-tabs button{border:0;background:none;border-bottom:2px solid transparent;border-radius:0;padding:8px 4px;margin-left:18px;color:#8a7d86}
+.ws .st-tabs button.on{background:none;color:var(--wine);border-bottom-color:var(--lav)}
+.ws .ws-grid{gap:48px 34px;margin-top:40px}
+.ws .ws-card{border:0;border-radius:0;background:transparent}
+.ws .ws-card:hover{transform:none;box-shadow:none}
+.ws-media{aspect-ratio:4/5;border-radius:4px}
+.ws-card:hover .ws-media>img:first-child{transform:scale(1.03)}
+.ws-aff{left:auto;right:0;bottom:0;border-radius:0;box-shadow:none;background:#fff;padding:8px 16px;font-size:1rem}
+.ws-ribbon{border-radius:0;background:#fff;color:var(--wine);left:0;top:0;letter-spacing:.16em}
+.ws .sc-b{padding:20px 0 0}
+.ws .sc-f{border-top:1px solid #eee}
+.ws-btn{border-radius:2px;letter-spacing:.06em}
+.ws-btn-main{background:var(--wine);box-shadow:none}
+.ws-btn-main:hover{background:var(--lav);box-shadow:none}
+.ws-btn-mint{border-radius:2px;box-shadow:none}
+.ws-free{background:#faf5f9!important;border-radius:4px!important;padding-bottom:8px}
+.ws-free .sc-b{padding:22px 22px 10px}
+.ws-gift{background:#faf5f9;color:var(--ink);border-radius:4px;box-shadow:none;margin-top:110px}
+.ws-gift-t .ws-h2{color:var(--wine)}
+.ws-gift-t .ws-eyebrow{color:#8a7d86}
+.ws-gift-t>p{color:var(--muted)}
+.ws-packs button{border-color:#e6d6e3;background:#fff;color:var(--wine);border-radius:4px}
+.ws-packs button:hover{border-color:var(--lav);background:#fff}
+.ws-packs .ws-best{background:#fff;border-color:var(--lav)}
+.ws-packs small{border-radius:2px}
+.ws-small{color:var(--muted)!important}
+.ws-aff-box{margin-top:110px}
+.ws-aff-card{border-radius:4px;background:#fff;border:1px solid #eee}
+.ws-quotes blockquote{border-radius:4px;border:0;border-left:2px solid var(--lav);background:#faf5f9}
+.ws-steps{margin-top:90px;gap:0;border-block:1px solid #eee}
+.ws-steps>div{border:0;border-radius:0;background:none;padding:30px 26px}
+.ws-steps>div+div{border-left:1px solid #eee}
+.ws .compare{border-radius:4px}
+.ws-close{background:#fff;border-top:1px solid #eee;margin-top:90px}
+.ws-close figure{border-radius:4px}
+@media (max-width:1000px){.ws-hero-in{grid-template-columns:1fr}.ws-hero-m{height:auto}.ws-ph-main{aspect-ratio:4/5;max-height:620px}}
+@media (max-width:640px){.ws-hero-m{height:auto}.ws-ph-main{width:100%}.ws .st-tabs button{margin-left:0;margin-right:16px}.ws-steps>div+div{border-left:0;border-top:1px solid #eee}.ws .ws-grid{gap:40px}}
 </style>
 </head>
 <body>
@@ -2022,7 +2073,7 @@ footer li,footer p{line-height:1.55}
         <p class="ws-lead"><span class="es">Herramientas, sesiones y programas creados por Mónica Villalba para que te escojas a ti: con claridad, con calma y con un plan.</span><span class="en">Tools, sessions and programs created by Mónica Villalba so you can choose yourself: with clarity, with calm and with a plan.</span></p>
         <div class="ws-cta">
           <a class="ws-btn ws-btn-main" href="#ws-shop" data-ws-go="ws-shop"><span class="es">Explorar la tienda</span><span class="en">Explore the store</span></a>
-          <a class="ws-btn ws-btn-ghost" href="#ws-finder" data-ws-go="ws-finder"><span class="es">¿Por dónde empiezo?</span><span class="en">Where do I start?</span></a>
+          <a class="ws-btn ws-btn-ghost" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ30Afns7x8yGQ702CVPW83g4ysUl9eOyE8bZS_6DDgQaTE1PfDGru5mgTbd0sEgRYm295PrZMOF" target="_blank" rel="noopener"><span class="es">Conversación gratuita de 20 min</span><span class="en">Free 20-min conversation</span></a>
         </div>
         <ul class="ws-trust">
           <li><span class="es">Pago seguro con tarjeta (Stripe)</span><span class="en">Secure card checkout (Stripe)</span></li>
@@ -2031,11 +2082,7 @@ footer li,footer p{line-height:1.55}
           <li><span class="es">Español e inglés</span><span class="en">Spanish &amp; English</span></li>
         </ul>
       </div>
-      <div class="ws-hero-m">
-        <figure class="ws-ph ws-ph-main"><video src="img/mi-historia.mp4" poster="img/mi-historia.jpg" autoplay muted loop playsinline preload="none" aria-label="Mónica presentando la cajita ¿Qué necesitas escuchar hoy?"></video></figure>
-        <figure class="ws-ph ws-ph-2"><img src="img/lanzamiento-cajita.jpg" alt="Lanzamiento de la cajita con Mujeres con Propósito" loading="lazy"><figcaption><span class="es">Lanzamiento de la cajita · Mujeres con Propósito</span><span class="en">Box launch · Mujeres con Propósito</span></figcaption></figure>
-        <p class="ws-sticker"><span class="es">Me escojo.</span><span class="en">I choose me.</span></p>
-      </div>
+      <div class="ws-hero-m"><figure class="ws-ph ws-ph-main"><img src="img/m-retrato.jpg" alt="Mónica Villalba" style="object-position:center 30%"></figure></div>
     </div>
   </div>
 
@@ -2046,21 +2093,7 @@ footer li,footer p{line-height:1.55}
   </div></div>
 
   <div class="wrap">
-    <!-- BUSCADOR -->
-    <div class="ws-finder rv" id="ws-finder">
-      <p class="ws-eyebrow"><span class="es">Encuentra lo tuyo en 5 segundos</span><span class="en">Find yours in 5 seconds</span></p>
-      <h3 class="ws-h2"><span class="es">¿Qué necesitas hoy?</span><span class="en">What do you need today?</span></h3>
-      <div class="ws-chips">
-        <button type="button" data-ws-pick="cajita"><span class="es">Una pausa para mí</span><span class="en">A pause for me</span></button>
-        <button type="button" data-ws-pick="sesion"><span class="es">Hablar con alguien que me escuche</span><span class="en">Talk to someone who listens</span></button>
-        <button type="button" data-ws-pick="impulso"><span class="es">Retomar mi proyecto</span><span class="en">Restart my project</span></button>
-        <button type="button" data-ws-pick="evolucion"><span class="es">Claridad profunda y un plan</span><span class="en">Deep clarity and a plan</span></button>
-        <button type="button" data-ws-pick="emprendedores"><span class="es">Hacer crecer mi negocio</span><span class="en">Grow my business</span></button>
-        <button type="button" data-ws-pick="cajita" data-ws-gift><span class="es">Un regalo con propósito</span><span class="en">A gift with purpose</span></button>
-      </div>
-    </div>
-
-    <!-- TIENDA -->
+     <!-- TIENDA -->
     <div id="ws-shop" class="ws-shop-h">
       <div>
         <p class="ws-eyebrow"><span class="es">La tienda</span><span class="en">The store</span></p>
@@ -2081,7 +2114,7 @@ footer li,footer p{line-height:1.55}
           <p class="ws-kind"><span class="es">Producto · Español o inglés</span><span class="en">Product · Spanish or English</span></p>
           <h3><span class="es">Cajita ¿Qué necesitas escuchar hoy?</span><span class="en">What do you need to hear today? box</span></h3>
           <p><span class="es">31 mensajes para acompañar tu día, uno para cada día del mes. Ábrela, respira y recibe lo que necesitas escuchar.</span><span class="en">31 messages to support your day, one for each day of the month. Open it, breathe and receive what you need to hear.</span></p>
-          <div class="ws-cover-row"><img src="img/cajita.jpg" alt="Diseño de la cajita ¿Qué necesitas escuchar hoy?" loading="lazy"><img src="img/cajita-tienda.jpg" alt="Una de las tarjetas de la cajita" loading="lazy"></div>
+          
           <label><span class="es">Cantidad</span><span class="en">Quantity</span><select data-opt="pack"><option value="1" data-es="1 cajita · $25" data-en="1 box · $25">1 cajita · $25</option><option value="2" data-es="2 cajitas · $45 (ahorras $5)" data-en="2 boxes · $45 (save $5)">2 cajitas · $45 (ahorras $5)</option><option value="3" data-es="3 cajitas · $65 (ahorras $10)" data-en="3 boxes · $65 (save $10)">3 cajitas · $65 (ahorras $10)</option></select></label>
           <label><span class="es">Entrega</span><span class="en">Delivery</span><select data-opt="ship"><option value="local" data-es="Recoger o entrega local (Wallington, NJ)" data-en="Pickup or local delivery (Wallington, NJ)">Recoger o entrega local (Wallington, NJ)</option><option value="envio" data-es="Envío por correo USPS (se suma al pagar)" data-en="USPS shipping (added at checkout)">Envío por correo USPS (se suma al pagar)</option></select></label>
           <div class="sc-f"><b class="sc-p" data-price>$25</b><button type="button" class="ws-btn ws-btn-main" data-add><span class="es">Agregar al carrito</span><span class="en">Add to cart</span></button></div>
@@ -2103,7 +2136,7 @@ footer li,footer p{line-height:1.55}
       </article>
 
       <article class="sc ws-card" data-kind="servicio" data-id="impulso">
-        <div class="ws-media"><img src="img/monica-azul.jpg" alt="Mónica presentando" loading="lazy" style="object-position:center 18%"><span class="ws-aff"><span class="es">Confío en mí</span><span class="en">I trust myself</span></span><img class="ws-cover" src="img/impulso.jpg" alt="Workbook IMPULSO" loading="lazy"></div>
+        <div class="ws-media"><img src="img/monica-azul.jpg" alt="Mónica presentando" loading="lazy" style="object-position:center 18%"><span class="ws-aff"><span class="es">Confío en mí</span><span class="en">I trust myself</span></span></div>
         <div class="sc-b">
           <p class="ws-kind"><span class="es">Mentoría uno a uno · 5 semanas</span><span class="en">One-on-one mentoring · 5 weeks</span></p>
           <h3>Impulso</h3>
@@ -2115,7 +2148,7 @@ footer li,footer p{line-height:1.55}
       </article>
 
       <article class="sc ws-card" data-kind="servicio" data-id="evolucion">
-        <div class="ws-media"><img src="img/monica-blanco.jpg" alt="Mónica en el jardín" loading="lazy" style="object-position:center 12%"><span class="ws-aff"><span class="es">Invierto en mí</span><span class="en">I invest in me</span></span><img class="ws-cover" src="img/workbook.jpg" alt="Cuaderno Evolución" loading="lazy"></div>
+        <div class="ws-media"><img src="img/monica-blanco.jpg" alt="Mónica en el jardín" loading="lazy" style="object-position:center 12%"><span class="ws-aff"><span class="es">Invierto en mí</span><span class="en">I invest in me</span></span></div>
         <div class="sc-b">
           <p class="ws-kind"><span class="es">Mentoría uno a uno · 8 semanas</span><span class="en">One-on-one mentoring · 8 weeks</span></p>
           <h3><span class="es">Evolución · Mentoría profunda</span><span class="en">Evolución · In-depth mentoring</span></h3>
@@ -2150,7 +2183,7 @@ footer li,footer p{line-height:1.55}
       </article>
 
       <article class="ws-card ws-free" data-ws-free>
-        <div class="ws-media"><img src="img/m-retrato.jpg" alt="Mónica Villalba" loading="lazy" style="object-position:center 25%"></div>
+        <div class="ws-media"><img src="img/monica-sesion.jpg" alt="Mónica Villalba" loading="lazy" style="object-position:center 30%"></div>
         <div class="sc-b">
           <p class="ws-kind"><span class="es">Sin costo · 20 minutos</span><span class="en">Free · 20 minutes</span></p>
           <h3><span class="es">¿Aún no sabes qué elegir?</span><span class="en">Not sure what to choose?</span></h3>
