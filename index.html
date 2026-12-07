@@ -1885,6 +1885,26 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
  .bt-sticky.show{display:flex}
  .bt{padding-bottom:84px!important}
 }
+
+/* v3.1 productos protagonistas */
+.bt-stage{position:relative;aspect-ratio:1/0.92;max-width:600px;width:100%;justify-self:center}
+.bt-st{position:absolute;display:block;text-decoration:none;border-radius:6px;box-shadow:0 26px 50px rgba(60,25,60,.22),0 4px 10px rgba(60,25,60,.12);transition:transform .5s ease,box-shadow .5s ease;background:#fff}
+.bt-st img{display:block;width:100%;height:auto;border-radius:6px}
+.bt-st>span{position:absolute;left:50%;bottom:-34px;transform:translateX(-50%);white-space:nowrap;font:italic 500 1.05rem var(--pf);color:var(--lav-d);opacity:0;transition:opacity .3s}
+.bt-st:hover{z-index:5;box-shadow:0 34px 60px rgba(60,25,60,.3)}
+.bt-st:hover>span{opacity:1}
+.bt-st-evo{width:39%;left:0;top:6%;transform:rotate(-7deg);z-index:1}
+.bt-st-imp{width:44%;right:0;top:2%;transform:rotate(6deg);z-index:2}
+.bt-st-caj{width:42%;left:29%;top:22%;z-index:3}
+.bt-st-msg{width:27%;right:2%;bottom:0;transform:rotate(9deg);z-index:4}
+.bt-st-evo:hover{transform:rotate(-7deg) translateY(-8px)}.bt-st-imp:hover{transform:rotate(6deg) translateY(-8px)}.bt-st-caj:hover{transform:translateY(-8px)}.bt-st-msg:hover{transform:rotate(9deg) translateY(-8px)}
+.bt-gal-main.contain{background:var(--lav-l)}
+.bt-gal-main.contain img{background:transparent;padding:18px;box-sizing:border-box}
+.bt-thumbs{grid-template-columns:repeat(7,1fr)}
+.bt-thumbs img{object-fit:cover;object-position:center top}
+.bt-prog-ph{display:block}
+.bt-need-i figure{background:var(--lav-l)}
+@media(max-width:760px){.bt-stage{aspect-ratio:1/0.98}.bt-thumbs{grid-template-columns:repeat(4,1fr)}.bt-st>span{display:none}}
 </style>
 </head>
 <body>
@@ -2001,7 +2021,12 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
   <!-- PORTADA -->
   <div class="bt-hero">
     <div class="bt-wrap bt-hero-in">
-      <figure class="bt-hero-ph"><img src="img/store/cajita-moni.jpg" alt="Mónica Villalba con la cajita ¿Qué necesitas escuchar hoy? el día del lanzamiento" style="object-position:55% 30%"></figure>
+      <div class="bt-stage" aria-label="Productos Mindful Wellness">
+        <a href="#bt-evolucion" data-bt-go class="bt-st bt-st-evo"><img src="img/workbook.jpg" alt="Workbook EVOLUCIÓN"><span>Evolución</span></a>
+        <a href="#bt-impulso" data-bt-go class="bt-st bt-st-imp"><img src="img/impulso.jpg" alt="Cuaderno IMPULSO"><span>Impulso</span></a>
+        <a href="#bt-cajita" data-bt-go class="bt-st bt-st-caj"><img src="img/store/caj-es-portada.jpg" alt="Cajita ¿Qué necesitas escuchar hoy?"><span><span class="es">La cajita</span><span class="en">The box</span></span></a>
+        <a href="#bt-cajita" data-bt-go class="bt-st bt-st-msg"><img src="img/store/caj-es-amor.jpg" alt="Mensaje de la cajita: Amarme también significa tomar decisiones"></a>
+      </div>
       <div class="bt-hero-t">
         <p class="bt-kicker">Mindful Wellness by Mónica Villalba</p>
         <h2 class="bt-h1"><span class="es">Me escojo.</span><span class="en">I choose me.</span></h2>
@@ -2016,9 +2041,9 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
   <div class="bt-wrap bt-sec">
     <h3 class="bt-h2 bt-center"><span class="es">¿Qué eliges hoy para ti?</span><span class="en">What do you choose for yourself today?</span></h3>
     <div class="bt-need">
-      <a href="#bt-cajita" data-bt-go class="bt-need-i"><figure><img src="img/store/cajita-lanzamiento.jpg" alt="Mujeres con Propósito con sus cajitas" loading="lazy" style="object-position:center 45%"></figure><p class="bt-aff"><span class="es">Cuido de mí</span><span class="en">I take care of me</span></p><p><span class="es">Una pausa diaria · La cajita</span><span class="en">A daily pause · The box</span></p></a>
-      <a href="#bt-impulso" data-bt-go class="bt-need-i"><figure><img src="img/monica-azul.jpg" alt="Mónica Villalba presentando" loading="lazy" style="object-position:center 15%"></figure><p class="bt-aff"><span class="es">Invierto en mí</span><span class="en">I invest in me</span></p><p><span class="es">Retomar mi proyecto · Impulso</span><span class="en">Restart my project · Impulso</span></p></a>
-      <a href="#bt-evolucion" data-bt-go class="bt-need-i"><figure><img src="img/monica-blanco.jpg" alt="Mónica Villalba en el jardín" loading="lazy" style="object-position:center 12%"></figure><p class="bt-aff"><span class="es">Me escojo</span><span class="en">I choose me</span></p><p><span class="es">Claridad y un plan · Evolución</span><span class="en">Clarity and a plan · Evolución</span></p></a>
+      <a href="#bt-cajita" data-bt-go class="bt-need-i"><figure><img src="img/store/caj-es-frente.jpg" alt="Mensaje de la cajita: Hoy pongo mi atención en lo que sí quiero hacer crecer" loading="lazy" style="object-position:center 40%"></figure><p class="bt-aff"><span class="es">Cuido de mí</span><span class="en">I take care of me</span></p><p><span class="es">Una pausa diaria · La cajita</span><span class="en">A daily pause · The box</span></p></a>
+      <a href="#bt-impulso" data-bt-go class="bt-need-i"><figure><img src="img/store/impulso-foto.webp" alt="Programa IMPULSO" loading="lazy" style="object-position:64% center"></figure><p class="bt-aff"><span class="es">Invierto en mí</span><span class="en">I invest in me</span></p><p><span class="es">Retomar mi proyecto · Impulso</span><span class="en">Restart my project · Impulso</span></p></a>
+      <a href="#bt-evolucion" data-bt-go class="bt-need-i"><figure><img src="img/store/evolucion-foto.webp" alt="Programa EVOLUCIÓN" loading="lazy" style="object-position:40% center"></figure><p class="bt-aff"><span class="es">Me escojo</span><span class="en">I choose me</span></p><p><span class="es">Claridad y un plan · Evolución</span><span class="en">Clarity and a plan · Evolución</span></p></a>
     </div>
   </div>
 
@@ -2026,11 +2051,13 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
   <div class="bt-pdp-bg" id="bt-cajita">
     <div class="bt-wrap bt-pdp">
       <div class="bt-gal">
-        <figure class="bt-gal-main"><img id="btMain" src="img/store/cajita-lanzamiento.jpg" alt="Lanzamiento de la cajita ¿Qué necesitas escuchar hoy?" style="object-position:center 40%"></figure>
-        <div class="bt-thumbs" role="list">
-          <button type="button" class="on" data-src="img/store/cajita-lanzamiento.jpg" data-pos="center 40%" aria-label="Foto del lanzamiento"><img src="img/store/cajita-lanzamiento.jpg" alt=""></button>
-          <button type="button" data-src="img/cajita.jpg" data-pos="center" aria-label="Portada de la cajita"><img src="img/cajita.jpg" alt=""></button>
-          <button type="button" data-src="img/cajita-tienda.jpg" data-pos="center" aria-label="Uno de los mensajes"><img src="img/cajita-tienda.jpg" alt=""></button>
+        <figure class="bt-gal-main contain"><img id="btMain" src="img/store/caj-es-portada.jpg" alt="Cajita ¿Qué necesitas escuchar hoy? (español)"></figure>
+        <div class="bt-thumbs">
+          <button type="button" class="on" data-src="img/store/caj-es-portada.jpg" data-pos="center" aria-label="Portada en español"><img src="img/store/caj-es-portada.jpg" alt=""></button>
+          <button type="button" data-src="img/store/caj-en-cover.jpg" data-pos="center" aria-label="Cover in English"><img src="img/store/caj-en-cover.jpg" alt=""></button>
+          <button type="button" data-src="img/store/caj-es-amor.jpg" data-pos="center" aria-label="Mensaje: Amor propio"><img src="img/store/caj-es-amor.jpg" alt=""></button>
+          <button type="button" data-src="img/store/caj-en-confidence.jpg" data-pos="center" aria-label="Message: Confidence"><img src="img/store/caj-en-confidence.jpg" alt=""></button>
+          <button type="button" data-src="img/store/caj-es-contraportada.jpg" data-pos="center" aria-label="31 mensajes"><img src="img/store/caj-es-contraportada.jpg" alt=""></button>
           <button type="button" data-src="img/store/cajita-dedicatoria.jpg" data-pos="center" aria-label="Tarjeta de dedicatoria"><img src="img/store/cajita-dedicatoria.jpg" alt=""></button>
           <button type="button" data-src="img/store/cajita-acompana.jpg" data-pos="center" aria-label="Tarjeta con código QR"><img src="img/store/cajita-acompana.jpg" alt=""></button>
         </div>
@@ -2067,7 +2094,7 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
     <h3 class="bt-h2 bt-center"><span class="es">Invierte en ti con un acompañamiento real</span><span class="en">Invest in yourself with real guidance</span></h3>
     <div class="bt-progs">
       <article class="sc bt-prog" data-kind="servicio" data-id="impulso" id="bt-impulso">
-        <figure><img src="img/monica-azul.jpg" alt="Mónica Villalba" loading="lazy" style="object-position:center 6%"><img class="bt-prod" src="img/impulso.jpg" alt="Workbook IMPULSO" loading="lazy"></figure>
+        <a class="bt-prog-ph" href="https://www.mindfulbymonica.com/impulso/" aria-label="Ver el programa IMPULSO"><figure><img src="img/store/impulso-foto.webp" alt="Programa IMPULSO: mentoría individual de 5 semanas" loading="lazy" style="object-position:30% center"><img class="bt-prod" src="img/impulso.jpg" alt="Cuaderno IMPULSO" loading="lazy"></figure></a>
         <div class="bt-prog-b">
           <p class="bt-aff"><span class="es">Invierto en mí</span><span class="en">I invest in me</span></p>
           <h4>Impulso <small><span class="es">· 5 semanas</span><span class="en">· 5 weeks</span></small></h4>
@@ -2078,7 +2105,7 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
         </div>
       </article>
       <article class="sc bt-prog" data-kind="servicio" data-id="evolucion" id="bt-evolucion">
-        <figure><img src="img/monica-blanco.jpg" alt="Mónica Villalba" loading="lazy" style="object-position:center 12%"><img class="bt-prod" src="img/workbook.jpg" alt="Cuaderno Evolución" loading="lazy"></figure>
+        <a class="bt-prog-ph" href="https://www.mindfulbymonica.com/evolucion/" aria-label="Ver el programa EVOLUCIÓN"><figure><img src="img/store/evolucion-foto.webp" alt="Programa EVOLUCIÓN: mentoría estratégica y crecimiento personal" loading="lazy" style="object-position:40% center"><img class="bt-prod" src="img/workbook.jpg" alt="Workbook EVOLUCIÓN" loading="lazy"></figure></a>
         <div class="bt-prog-b">
           <p class="bt-aff"><span class="es">Me escojo</span><span class="en">I choose me</span></p>
           <h4>Evolución <small><span class="es">· 8 semanas</span><span class="en">· 8 weeks</span></small></h4>
