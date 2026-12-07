@@ -1905,6 +1905,29 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
 .bt-prog-ph{display:block}
 .bt-need-i figure{background:var(--lav-l)}
 @media(max-width:760px){.bt-stage{aspect-ratio:1/0.98}.bt-thumbs{grid-template-columns:repeat(4,1fr)}.bt-st>span{display:none}}
+
+/* v3.2 marca + fotos HD */
+.bt{--lav:#b256a7;--mint:#75d375}
+.bt-st-evo{width:36%;left:0;top:4%;transform:rotate(-6deg);z-index:1}
+.bt-st-imp{width:36%;right:0;left:auto;top:0;transform:rotate(5deg);z-index:2}
+.bt-st-caj{width:58%;left:21%;top:30%;z-index:3}
+.bt-st-imp:hover{transform:rotate(5deg) translateY(-8px)}.bt-st-evo:hover{transform:rotate(-6deg) translateY(-8px)}
+.bt-st>span{bottom:-32px}
+.bt-stage{aspect-ratio:1/1.02}
+.bt-gal-main{aspect-ratio:1/1;background:var(--lav-l)}
+.bt-thumbs{grid-template-columns:repeat(5,1fr)}
+.bt-langs{font:italic 500 1.25rem var(--cg);color:var(--lav-d);margin:-4px 0 10px}
+.bt-seg button[lang=ar]{font-family:"Nunito Sans",Tahoma,sans-serif}
+.bt .bt-kicker{color:var(--lav)}
+.bt-top{background:linear-gradient(90deg,#8e3f86,#b256a7 55%,#8e3f86)}
+.bt-gift{background:linear-gradient(135deg,#6b2a68 0%,#8e3f86 55%,#b256a7 100%)}
+.bt-gift .bt-kicker{color:#c7f2c7}
+.bt-gift figure{max-width:420px}
+[data-bt-save]{color:#2e7a38;background:rgba(117,211,117,.18);padding:3px 10px;border-radius:999px}
+[data-bt-save]:empty{display:none}
+.bt-prog .bt-prod{width:128px;box-shadow:0 14px 30px rgba(40,20,40,.35)}
+@media(max-width:760px){.bt-prog .bt-prod{width:96px}}
+@media(max-width:760px){.bt-stage{aspect-ratio:1/1.05}.bt-st-caj{width:62%;left:19%;top:32%}.bt-thumbs{grid-template-columns:repeat(5,1fr)}}
 </style>
 </head>
 <body>
@@ -2022,10 +2045,9 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
   <div class="bt-hero">
     <div class="bt-wrap bt-hero-in">
       <div class="bt-stage" aria-label="Productos Mindful Wellness">
-        <a href="#bt-evolucion" data-bt-go class="bt-st bt-st-evo"><img src="img/workbook.jpg" alt="Workbook EVOLUCIÓN"><span>Evolución</span></a>
-        <a href="#bt-impulso" data-bt-go class="bt-st bt-st-imp"><img src="img/impulso.jpg" alt="Cuaderno IMPULSO"><span>Impulso</span></a>
-        <a href="#bt-cajita" data-bt-go class="bt-st bt-st-caj"><img src="img/store/caj-es-portada.jpg" alt="Cajita ¿Qué necesitas escuchar hoy?"><span><span class="es">La cajita</span><span class="en">The box</span></span></a>
-        <a href="#bt-cajita" data-bt-go class="bt-st bt-st-msg"><img src="img/store/caj-es-amor.jpg" alt="Mensaje de la cajita: Amarme también significa tomar decisiones"></a>
+        <a href="#bt-evolucion" data-bt-go class="bt-st bt-st-evo"><img src="img/store/evolucion-workbook.jpg" alt="Workbook EVOLUCIÓN" width="900" height="1124"><span>Evolución</span></a>
+        <a href="#bt-impulso" data-bt-go class="bt-st bt-st-imp"><img src="img/store/impulso-portada.jpg" alt="Programa IMPULSO" width="1440" height="1800"><span>Impulso</span></a>
+        <a href="#bt-cajita" data-bt-go class="bt-st bt-st-caj"><img src="img/store/cajita-foto-flores.jpg" alt="Cajita ¿Qué necesitas escuchar hoy? con sus 31 tarjetas" width="1254" height="1254"><span>¿Qué necesitas escuchar hoy?</span></a>
       </div>
       <div class="bt-hero-t">
         <p class="bt-kicker">Mindful Wellness by Mónica Villalba</p>
@@ -2041,9 +2063,9 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
   <div class="bt-wrap bt-sec">
     <h3 class="bt-h2 bt-center"><span class="es">¿Qué eliges hoy para ti?</span><span class="en">What do you choose for yourself today?</span></h3>
     <div class="bt-need">
-      <a href="#bt-cajita" data-bt-go class="bt-need-i"><figure><img src="img/store/caj-es-frente.jpg" alt="Mensaje de la cajita: Hoy pongo mi atención en lo que sí quiero hacer crecer" loading="lazy" style="object-position:center 40%"></figure><p class="bt-aff"><span class="es">Cuido de mí</span><span class="en">I take care of me</span></p><p><span class="es">Una pausa diaria · La cajita</span><span class="en">A daily pause · The box</span></p></a>
-      <a href="#bt-impulso" data-bt-go class="bt-need-i"><figure><img src="img/store/impulso-foto.webp" alt="Programa IMPULSO" loading="lazy" style="object-position:64% center"></figure><p class="bt-aff"><span class="es">Invierto en mí</span><span class="en">I invest in me</span></p><p><span class="es">Retomar mi proyecto · Impulso</span><span class="en">Restart my project · Impulso</span></p></a>
-      <a href="#bt-evolucion" data-bt-go class="bt-need-i"><figure><img src="img/store/evolucion-foto.webp" alt="Programa EVOLUCIÓN" loading="lazy" style="object-position:40% center"></figure><p class="bt-aff"><span class="es">Me escojo</span><span class="en">I choose me</span></p><p><span class="es">Claridad y un plan · Evolución</span><span class="en">Clarity and a plan · Evolución</span></p></a>
+      <a href="#bt-cajita" data-bt-go class="bt-need-i"><figure><img src="img/store/cajita-foto-vela.jpg" alt="¿Qué necesitas escuchar hoy? junto a una vela" loading="lazy" style="object-position:center 70%"></figure><p class="bt-aff"><span class="es">Cuido de mí</span><span class="en">I take care of me</span></p><p><span class="es">Una pausa diaria · La cajita</span><span class="en">A daily pause · The box</span></p></a>
+      <a href="#bt-impulso" data-bt-go class="bt-need-i"><figure><img src="img/store/impulso-cima.jpg" alt="Programa IMPULSO" loading="lazy" style="object-position:72% center"></figure><p class="bt-aff"><span class="es">Invierto en mí</span><span class="en">I invest in me</span></p><p><span class="es">Retomar mi proyecto · Impulso</span><span class="en">Restart my project · Impulso</span></p></a>
+      <a href="#bt-evolucion" data-bt-go class="bt-need-i"><figure><img src="img/store/evolucion-camino.jpg" alt="Programa EVOLUCIÓN" loading="lazy" style="object-position:50% center"></figure><p class="bt-aff"><span class="es">Me escojo</span><span class="en">I choose me</span></p><p><span class="es">Claridad y un plan · Evolución</span><span class="en">Clarity and a plan · Evolución</span></p></a>
     </div>
   </div>
 
@@ -2051,20 +2073,19 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
   <div class="bt-pdp-bg" id="bt-cajita">
     <div class="bt-wrap bt-pdp">
       <div class="bt-gal">
-        <figure class="bt-gal-main contain"><img id="btMain" src="img/store/caj-es-portada.jpg" alt="Cajita ¿Qué necesitas escuchar hoy? (español)"></figure>
+        <figure class="bt-gal-main"><img id="btMain" src="img/store/cajita-foto-flores.jpg" alt="¿Qué necesitas escuchar hoy? 31 tarjetas de reflexión"></figure>
         <div class="bt-thumbs">
-          <button type="button" class="on" data-src="img/store/caj-es-portada.jpg" data-pos="center" aria-label="Portada en español"><img src="img/store/caj-es-portada.jpg" alt=""></button>
-          <button type="button" data-src="img/store/caj-en-cover.jpg" data-pos="center" aria-label="Cover in English"><img src="img/store/caj-en-cover.jpg" alt=""></button>
-          <button type="button" data-src="img/store/caj-es-amor.jpg" data-pos="center" aria-label="Mensaje: Amor propio"><img src="img/store/caj-es-amor.jpg" alt=""></button>
-          <button type="button" data-src="img/store/caj-en-confidence.jpg" data-pos="center" aria-label="Message: Confidence"><img src="img/store/caj-en-confidence.jpg" alt=""></button>
-          <button type="button" data-src="img/store/caj-es-contraportada.jpg" data-pos="center" aria-label="31 mensajes"><img src="img/store/caj-es-contraportada.jpg" alt=""></button>
-          <button type="button" data-src="img/store/cajita-dedicatoria.jpg" data-pos="center" aria-label="Tarjeta de dedicatoria"><img src="img/store/cajita-dedicatoria.jpg" alt=""></button>
-          <button type="button" data-src="img/store/cajita-acompana.jpg" data-pos="center" aria-label="Tarjeta con código QR"><img src="img/store/cajita-acompana.jpg" alt=""></button>
+          <button type="button" class="on" data-src="img/store/cajita-foto-flores.jpg" data-pos="50% 50%" aria-label="Foto de la cajita con flores"><img src="img/store/cajita-foto-flores.jpg" alt="" loading="lazy"></button>
+          <button type="button" data-src="img/store/cajita-foto-neutro.jpg" data-pos="50% 50%" aria-label="Foto de la cajita"><img src="img/store/cajita-foto-neutro.jpg" alt="" loading="lazy"></button>
+          <button type="button" class="on" data-src="img/store/cajita-foto-vela.jpg" data-pos="50% 50%" aria-label="Foto de la cajita con vela"><img src="img/store/cajita-foto-vela.jpg" alt="" loading="lazy"></button>
+          <button type="button" class="on" data-src="img/store/cajita-dedicatoria.jpg" data-pos="50% 50%" aria-label="Tarjeta de dedicatoria"><img src="img/store/cajita-dedicatoria.jpg" alt="" loading="lazy"></button>
+          <button type="button" class="on" data-src="img/store/cajita-acompana.jpg" data-pos="50% 50%" aria-label="Tarjeta con código QR"><img src="img/store/cajita-acompana.jpg" alt="" loading="lazy"></button>
         </div>
       </div>
       <article class="sc bt-buy" data-kind="producto" data-id="cajita">
         <p class="bt-kicker"><span class="es">Cuido de mí · Edición Mujeres con Propósito</span><span class="en">I take care of me · Mujeres con Propósito edition</span></p>
-        <h3 class="bt-h2"><span class="es">Cajita ¿Qué necesitas escuchar hoy?</span><span class="en">“What do you need to hear today?” box</span></h3>
+        <h3 class="bt-h2"><span class="es">¿Qué necesitas escuchar hoy?</span><span class="en">What do you need to hear today?</span></h3>
+        <p class="bt-langs"><span class="es">31 tarjetas de reflexión · Disponible en inglés, español y árabe</span><span class="en">31 reflection cards · Available in English, Spanish and Arabic</span></p>
         <p class="bt-price"><b class="sc-p" data-price>$25</b> <small data-bt-save></small></p>
         <p class="bt-desc"><span class="es">31 mensajes para acompañar tu día, uno para cada día del mes. Ábrela, respira, recibe tu mensaje y elige cómo quieres vivir hoy.</span><span class="en">31 messages to walk with you, one for each day of the month. Open it, breathe, receive your message and choose how you want to live today.</span></p>
         <ul class="bt-list">
@@ -2073,8 +2094,8 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
           <li><span class="es">Código QR con un video de instrucciones para usarla</span><span class="en">QR code with an instruction video on how to use it</span></li>
         </ul>
         <div class="bt-opt"><span class="bt-lbl"><span class="es">Idioma</span><span class="en">Language</span></span>
-          <div class="bt-seg" data-bt-seg="lang"><button type="button" class="on" data-v="es">Español</button><button type="button" data-v="en">English</button></div>
-          <select data-opt="lang" hidden><option value="es">Español</option><option value="en">English</option></select></div>
+          <div class="bt-seg" data-bt-seg="lang"><button type="button" class="on" data-v="es">Español</button><button type="button" data-v="en">English</button><button type="button" data-v="ar" lang="ar">العربية</button></div>
+          <select data-opt="lang" hidden><option value="es">Español</option><option value="en">English</option><option value="ar">العربية</option></select></div>
         <div class="bt-opt"><span class="bt-lbl"><span class="es">Cantidad</span><span class="en">Quantity</span></span>
           <div class="bt-seg bt-seg3" data-bt-seg="pack"><button type="button" class="on" data-v="1"><b>1</b> $25</button><button type="button" data-v="2"><b>2</b> $45</button><button type="button" data-v="3"><b>3</b> $65</button></div>
           <select data-opt="pack" hidden><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></div>
@@ -2094,7 +2115,7 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
     <h3 class="bt-h2 bt-center"><span class="es">Invierte en ti con un acompañamiento real</span><span class="en">Invest in yourself with real guidance</span></h3>
     <div class="bt-progs">
       <article class="sc bt-prog" data-kind="servicio" data-id="impulso" id="bt-impulso">
-        <a class="bt-prog-ph" href="https://www.mindfulbymonica.com/impulso/" aria-label="Ver el programa IMPULSO"><figure><img src="img/store/impulso-foto.webp" alt="Programa IMPULSO: mentoría individual de 5 semanas" loading="lazy" style="object-position:30% center"><img class="bt-prod" src="img/impulso.jpg" alt="Cuaderno IMPULSO" loading="lazy"></figure></a>
+        <a class="bt-prog-ph" href="https://www.mindfulbymonica.com/impulso/" aria-label="Ver el programa IMPULSO"><figure><img src="img/store/impulso-cima.jpg" alt="Programa IMPULSO: mentoría individual de 5 semanas" loading="lazy" style="object-position:70% center"><img class="bt-prod" src="img/store/impulso-portada.jpg" alt="IMPULSO, mentoría individual de 5 semanas" loading="lazy"></figure></a>
         <div class="bt-prog-b">
           <p class="bt-aff"><span class="es">Invierto en mí</span><span class="en">I invest in me</span></p>
           <h4>Impulso <small><span class="es">· 5 semanas</span><span class="en">· 5 weeks</span></small></h4>
@@ -2105,13 +2126,13 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
         </div>
       </article>
       <article class="sc bt-prog" data-kind="servicio" data-id="evolucion" id="bt-evolucion">
-        <a class="bt-prog-ph" href="https://www.mindfulbymonica.com/evolucion/" aria-label="Ver el programa EVOLUCIÓN"><figure><img src="img/store/evolucion-foto.webp" alt="Programa EVOLUCIÓN: mentoría estratégica y crecimiento personal" loading="lazy" style="object-position:40% center"><img class="bt-prod" src="img/workbook.jpg" alt="Workbook EVOLUCIÓN" loading="lazy"></figure></a>
+        <a class="bt-prog-ph" href="https://www.mindfulbymonica.com/evolucion/" aria-label="Ver el programa EVOLUCIÓN"><figure><img src="img/store/evolucion-camino.jpg" alt="Programa EVOLUCIÓN: mentoría estratégica y crecimiento personal" loading="lazy" style="object-position:50% center"><img class="bt-prod" src="img/store/evolucion-workbook.jpg" alt="Workbook EVOLUCIÓN" loading="lazy"></figure></a>
         <div class="bt-prog-b">
           <p class="bt-aff"><span class="es">Me escojo</span><span class="en">I choose me</span></p>
           <h4>Evolución <small><span class="es">· 8 semanas</span><span class="en">· 8 weeks</span></small></h4>
           <p><span class="es">Para pasar de “sé que puedo más” a un plan claro que ya estás viviendo. Tres fases: Claridad, Confianza y Propósito.</span><span class="en">To go from “I know I can do more” to a clear plan you are already living. Three phases: Clarity, Confidence and Purpose.</span></p>
           <ul class="bt-list"><li><span class="es">8 sesiones individuales de 60 minutos</span><span class="en">8 one-on-one 60-minute sessions</span></li><li><span class="es">Cuaderno Evolución exclusivo</span><span class="en">Exclusive Evolución workbook</span></li><li><span class="es">Seguimiento semanal y plan a tu medida</span><span class="en">Weekly follow-up and a tailored plan</span></li></ul>
-          <div class="bt-prog-f"><b class="sc-p">$600</b><button type="button" class="bt-btn" data-add><span class="es">Agregar al carrito</span><span class="en">Add to cart</span></button></div>
+          <div class="bt-prog-f"><b class="sc-p">$599</b><button type="button" class="bt-btn" data-add><span class="es">Agregar al carrito</span><span class="en">Add to cart</span></button></div>
           <p class="bt-note"><span class="es">Disponible en cuotas con Klarna o Affirm.</span><span class="en">Available in installments with Klarna or Affirm.</span></p>
           <a class="bt-link" href="https://www.mindfulbymonica.com/evolucion/"><span class="es">Ver el programa completo →</span><span class="en">See the full program →</span></a>
         </div>
@@ -2124,17 +2145,13 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
         <select data-opt="mode" aria-label="Modalidad"><option value="virtual">Virtual</option><option value="presencial" data-es="Presencial" data-en="In person">Presencial</option></select>
         <b class="sc-p" data-price>$75</b><button type="button" class="bt-btn bt-btn-line" data-add><span class="es">Reservar</span><span class="en">Book</span></button>
       </article>
-      <article class="sc bt-mini" data-kind="servicio" data-id="emprendedores">
-        <div><h5><span class="es">Crezcamos juntas · 8 semanas</span><span class="en">Let’s grow together · 8 weeks</span></h5><p><span class="es">Programa para emprendedoras. Cuotas con Klarna o Affirm.</span><span class="en">Program for women entrepreneurs. Klarna or Affirm installments.</span></p></div>
-        <b class="sc-p">$697</b><button type="button" class="bt-btn bt-btn-line" data-add><span class="es">Agregar</span><span class="en">Add</span></button>
-      </article>
     </div>
   </div>
 
   <!-- REGALO -->
   <div class="bt-gift" id="bt-regalo">
     <div class="bt-wrap bt-gift-in">
-      <figure><img src="img/store/cajita-dedicatoria.jpg" alt="Tarjeta de dedicatoria de la cajita" loading="lazy"></figure>
+      <figure><img src="img/store/cajita-foto-neutro.jpg" alt="¿Qué necesitas escuchar hoy? para regalar" loading="lazy"></figure>
       <div>
         <p class="bt-kicker"><span class="es">Regala bienestar</span><span class="en">Give well-being</span></p>
         <h3 class="bt-h2"><span class="es">Un regalo que se abre todos los días</span><span class="en">A gift that opens every day</span></h3>
@@ -2164,7 +2181,7 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
   <!-- PREGUNTAS -->
   <div class="bt-wrap bt-sec bt-faq" id="bt-faq">
     <h3 class="bt-h2 bt-center"><span class="es">Preguntas frecuentes</span><span class="en">Frequently asked questions</span></h3>
-    <details><summary><span class="es">¿En qué idiomas está la cajita?</span><span class="en">What languages is the box in?</span></summary><p><span class="es">En español y en inglés. Eliges el idioma antes de agregarla al carrito.</span><span class="en">Spanish and English. Choose the language before adding it to your cart.</span></p></details>
+    <details><summary><span class="es">¿En qué idiomas está la cajita?</span><span class="en">What languages is the box in?</span></summary><p><span class="es">En español, inglés y árabe. Eliges el idioma antes de agregarla al carrito.</span><span class="en">Spanish, English and Arabic. Choose the language before adding it to your cart.</span></p></details>
     <details><summary><span class="es">¿Cómo la recibo?</span><span class="en">How do I get it?</span></summary><p><span class="es">Puedes recogerla en Wallington, NJ, recibirla con entrega local o por correo USPS. El envío se suma al pagar con tarjeta; si pagas por Zelle te confirmamos el costo por WhatsApp.</span><span class="en">Pick it up in Wallington, NJ, get local delivery or USPS mail. Shipping is added at card checkout; if you pay by Zelle we confirm the cost on WhatsApp.</span></p></details>
     <details><summary><span class="es">¿Cómo puedo pagar?</span><span class="en">How can I pay?</span></summary><p><span class="es">Con tarjeta, Apple Pay o Google Pay en el pago seguro de Stripe, o por Zelle a Mindful Wellness &amp; Coaching LLC. Los programas también se pueden pagar en cuotas con Klarna o Affirm.</span><span class="en">By card, Apple Pay or Google Pay through Stripe’s secure checkout, or by Zelle to Mindful Wellness &amp; Coaching LLC. Programs can also be paid in installments with Klarna or Affirm.</span></p></details>
     <details><summary><span class="es">¿Qué pasa después de comprar un programa?</span><span class="en">What happens after I buy a program?</span></summary><p><span class="es">Mónica te contacta para agendar tu primera sesión, virtual o presencial.</span><span class="en">Mónica contacts you to schedule your first session, virtual or in person.</span></p></details>
@@ -2598,9 +2615,9 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
     var CAJ={local1:"https://buy.stripe.com/9B6dRabZf3K45VC3qeenS09",local2:"https://buy.stripe.com/4gM5kE4wNcgAabS1i6enS0a",local3:"https://buy.stripe.com/eVqfZi3sJeoI4Ry2maenS0h",
              envio1:"https://buy.stripe.com/5kQ6oI3sJ94o2Jq4uienS0c",envio2:"https://buy.stripe.com/fZudRabZf80k1Fm5ymenS0d",envio3:"https://buy.stripe.com/dRm3cwd3jeoI5VCaSGenS0i"};
     var PRODUCTS={
-      cajita:{n:["Cajita ¿Qué necesitas escuchar hoy?","What do you need to hear today? box"]},
+      cajita:{n:["¿Qué necesitas escuchar hoy? · 31 tarjetas","What do you need to hear today? · 31 cards"]},
       sesion:{n:["Sesión individual con Mónica","One-on-one session with Mónica"],unit:75,link:"https://book.stripe.com/cNidRaaVb80kbfW9OCenS0p"},
-      evolucion:{n:["Evolución · Mentoría profunda","Evolución · In-depth mentoring"],unit:600,link:"https://book.stripe.com/14A4gA6EVfsMgAg0e2enS0q"},
+      evolucion:{n:["Evolución · Mentoría profunda","Evolución · In-depth mentoring"],unit:599,link:""},
       impulso:{n:["Impulso · Curso (5 sesiones)","Impulso · Course (5 sessions)"],unit:375,link:"https://book.stripe.com/fZu9AU4wN1BWck0e4SenS0t"},
       emprendedores:{n:["Haz crecer tu negocio · Programa para emprendedores","Grow your business · Entrepreneur program"],unit:697,link:"https://book.stripe.com/aFa3cw1kBfsMes88KyenS0s"},
       florecer:{n:["Florecer en Gratitud (21 nov)","Florecer en Gratitud (Nov 21)"],unit:50,link:"https://book.stripe.com/00w8wQ0gxgwQ3NuaSGenS0n"}
@@ -2618,7 +2635,7 @@ section#store.bt .bt-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.12 var(--pf)}
       return o;
     }
     function label(o){var l=L(),n=PRODUCTS[o.id].n[l],d='';
-      if(o.id==='cajita')d=o.qty+(l?' box(es) · ':' cajita(s) · ')+(o.ship==='envio'?(l?'USPS shipping':'envío USPS'):(l?'pickup/local':'recoger/local'));if(o.id==='cajita'&&o.lang)d+=' · '+(o.lang==='en'?'English':'Español');
+      if(o.id==='cajita')d=o.qty+(l?' box(es) · ':' cajita(s) · ')+(o.ship==='envio'?(l?'USPS shipping':'envío USPS'):(l?'pickup/local':'recoger/local'));if(o.id==='cajita'&&o.lang)d+=' · '+({en:'English',es:'Español',ar:'العربية (Árabe)'}[o.lang]||o.lang);
       if(o.id==='sesion')d=o.qty+(l?' session(s) · ':' sesión(es) · ')+(o.mode==='presencial'?(l?'in person':'presencial'):'virtual');
       return {n:n,d:d};}
     function render(){
