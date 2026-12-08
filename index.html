@@ -2013,6 +2013,15 @@ section#store.bt .bt-h1 em{font-style:italic;color:var(--lav)}
  .bt-wa-float span{display:none}
  .bt-foot{padding-bottom:96px}
 }
+
+/* Celular: fotos completas arriba, texto abajo, sin color sobre los rostros */
+@media (max-width:760px){
+  .duo-grid.two-p #familias.ph-panel,.duo-grid.two-p #empleo.ph-panel{padding-top:66.7%!important;background-size:100% auto!important;background-position:center top!important;background-repeat:no-repeat!important;background-color:#5b2a5c!important;align-items:flex-end!important;min-height:0!important}
+  .duo-grid.two-p #familias.ph-panel:before,.duo-grid.two-p #empleo.ph-panel:before{background:linear-gradient(to bottom,rgba(91,42,92,0) 0,rgba(91,42,92,0) calc(66.7vw - 40px),#5b2a5c calc(66.7vw - 2px))!important}
+  .duo-grid.two-p .ph-in{padding:22px 22px 26px!important}
+  .duo-grid.two-p .ph-in .eyebrow{line-height:1.5}
+  .cm-card[href="#individual"] .cm-ci{background-position:center 18%!important}
+}
 </style>
 </head>
 <body>
